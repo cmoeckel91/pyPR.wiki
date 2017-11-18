@@ -2,4 +2,4 @@ Wiki entries can be modified by collaborators, by clicking using the "Edit" butt
 
 * New lines are initiated by inserting `<br/>`
 * Bulleted list are started by: `*`
-* Code is highlighted using: ` `code ` `
+* Code is highlighted using: ` \`code \` `
