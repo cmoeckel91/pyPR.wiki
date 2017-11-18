@@ -14,4 +14,4 @@ Git is a version control tool, that allows you to develop and share code with a 
 
 # Setup access  
 * Generate a SSH-key and forward it to Chris, so I can give you access 
-* `ssh-keygen -t rsa -b 4096 -C "your_email@example.com`
+    * `ssh-keygen -t rsa -b 4096 -C "your_email@example.com"`
