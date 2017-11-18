@@ -7,10 +7,10 @@ Git is a version control tool, that allows you to develop and share code with a 
 * Otherwise download it for your platform from the [git - website](https://git-scm.com/downloads)
 
 # Setting up git 
-* Username under which your contribute to the project 
-** `git config --global user.name "user name"`
-* Email, serves as a key 
-** `git config --global user.email "email@example.com"`
+* Username under which your contribute to the project <br/>
+    * `git config --global user.name "user name"`
+* Email, serves as a key <br/>
+    * `git config --global user.email "email@example.com"`
 
 # Setup access  
 * Generate a SSH-key and forward it to Chris, so I can give you access 
