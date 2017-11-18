@@ -12,4 +12,4 @@ This wiki contains workflows, tutorials, tips and tricks for working with radio 
 [[Tutorials: Git clone]] How to setup your git for the first time 
 
 ## Wiki 
-[[Tutorials: Wiki cheatsheet]] How to adjust the wiki entries 
+[[Tutorials: Wiki cheatsheet]] How to edit the wiki entries 
