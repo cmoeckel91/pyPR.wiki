@@ -1,4 +1,3 @@
-`
 def function(arg1, arg2):
     """Summary line.
 
@@ -47,4 +46,3 @@ def function(arg1, arg2):
     """
     # Function 
     return [out1,out2]
-`
