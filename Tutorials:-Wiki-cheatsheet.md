@@ -1,0 +1,1 @@
+Wiki entries can be modified by collaboratos, by clicking using the "Edit entry"
