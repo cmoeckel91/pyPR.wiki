@@ -1,3 +1,4 @@
+    
 def function(arg1, arg2):
     """Summary line.
 
