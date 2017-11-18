@@ -6,5 +6,10 @@ This repository contains code developed for planetary radio data. It is develope
 This wiki contains workflows, tutorials, tips and tricks for working with radio data, mostly taken by the VLA.
 
 # Quick links:
-[[Tutorials: Git setup]] How to setup your git for the first time 
+
+## Git
+[[Tutorials: Git setup]] How to setup your git for the first time <br/>
 [[Tutorials: Git clone]] How to setup your git for the first time 
+
+## Wiki 
+[[Tutorials: Wiki cheatsheet]] How to adjust the wiki entries 
