@@ -1,4 +1,5 @@
-`def function(arg1, arg2):
+`
+def function(arg1, arg2):
     """Summary line.
 
     Extended description of the function.
