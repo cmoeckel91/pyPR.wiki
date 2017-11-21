@@ -7,7 +7,7 @@ This tutorial walks you through copying the data to your local machine.
 Open up phython (>3.x), ideally ipython. 
 
 To get started with the functionality: 
-
+`import numpy as np ` <br/>
 `import pyPR ` <br/>
 `from pyPR import PlanetGeometry `<br/>
 `Jupiter = pyPR.PlanetGeometry.Planet('Jupiter')`<br/>
