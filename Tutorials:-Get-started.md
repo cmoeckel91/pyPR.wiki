@@ -18,6 +18,6 @@ To get started with the functionality:
 `nu = 22e9; T = 132.7; p = np.array([0.075,0.065])`<br/>
 `Jupiter.ephemeris(tstart,tend,nstep)`<br/>
 `Jupiter.casamodel(nu,T,p,beamsize)`<br/>
-# Plot the model '
+# Plot the model 
 `Jupiter.plotmodel()`<br/>
 
