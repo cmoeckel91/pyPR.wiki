@@ -4,8 +4,11 @@ This tutorial walks you through copying the data to your local machine.
 2. Make a directory called pyPR, and move to the directory. 
 3. `git clone https://github.com/cmoeckel91/pyPR.git `
 
-Open up phython (>3.x), ideally ipython. <br/>
-`source activate <py3 env>` <br/> 
+Open up terminal, activate your phtyon 3 environment (>3.x) <br/>
+`source activate <py3x env>` <br/> 
+
+Open python/Ipython ideally <br/>
+`ipython`
 
 To get started introduce often used functionalities:<br/> 
 `import numpy as np ` <br/>
