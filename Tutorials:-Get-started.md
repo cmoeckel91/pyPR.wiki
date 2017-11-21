@@ -7,7 +7,7 @@ This tutorial walks you through copying the data to your local machine.
 Open up phython (>3.x), ideally ipython. <br/>
 `source activate <py3 env>` <br/> 
 
-To get started with the functionality:<br/> 
+To get started introduce often used functionalities:<br/> 
 `import numpy as np ` <br/>
 `import matplotlib.pyplot as plt `<br/>
 `import pyPR ` <br/>
