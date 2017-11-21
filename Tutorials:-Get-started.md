@@ -11,6 +11,13 @@ To get started with the functionality:
 `import pyPR ` <br/>
 `from pyPR import PlanetGeometry `<br/>
 `Jupiter = pyPR.PlanetGeometry.Planet('Jupiter')`<br/>
-
-
+# Generate the model 
+`tstart = '2017-02-02 08:24'`<br/>
+`tend = '2017-02-02 08:25'`<br/>
+`nstep = 1; `<br/>
+`nu = 22e9; T = 132.7; p = np.array([0.075,0.065])`<br/>
+`Jupiter.ephemeris(tstart,tend,nstep)`<br/>
+`Jupiter.casamodel(nu,T,p,beamsize)`<br/>
+# Plot the model '
+`Jupiter.plotmodel()`<br/>
 
