@@ -8,9 +8,9 @@ Open up phython (>3.x), ideally ipython.
 
 To get started with the functionality: 
 
-`import pyPR `
-`from pyPR import PlanetGeometry `
-`Jupiter = pyPR.PlanetGeometry.Planet('Jupiter')`
+`import pyPR ` <br/>
+`from pyPR import PlanetGeometry `<br/>
+`Jupiter = pyPR.PlanetGeometry.Planet('Jupiter')`<br/>
 
 
 
