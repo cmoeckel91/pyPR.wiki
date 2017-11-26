@@ -15,7 +15,7 @@ To get started introduce often used functionalities:<br/>
 `import matplotlib.pyplot as plt `<br/>
 `import pyPR ` <br/>
 `from pyPR import PlanetGeometry `<br/>
-`Jupiter = pyPR.PlanetGeometry.Planet('Jupiter')`<br/>
+`Jupiter = PlanetGeometry.Planet('Jupiter')`<br/>
 # Generate the model 
 `tstart = '2017-02-02 08:24'`<br/>
 `tend = '2017-02-02 08:25'`<br/>
@@ -24,5 +24,5 @@ To get started introduce often used functionalities:<br/>
 `Jupiter.ephemeris(tstart,tend,nstep)`<br/>
 `Jupiter.casamodel(nu,T,p,beamsize)`<br/>
 # Plot the model 
-`Jupiter.plotmodel()`<br/>
+`Jupiter.plotmodel(Jupiter.model)`<br/>
 
