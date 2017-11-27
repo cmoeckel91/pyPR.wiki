@@ -15,7 +15,6 @@ To get started introduce often used functionalities:<br/>
 `import matplotlib.pyplot as plt `<br/>
 `import pyPR ` <br/>
 `from pyPR import PlanetGeometry `<br/>
-`cd pyPR`<br/>
 `Jupiter = PlanetGeometry.Planet('Jupiter')`<br/>
 # Generate the model 
 `tstart = '2017-02-02 08:24'`<br/>
