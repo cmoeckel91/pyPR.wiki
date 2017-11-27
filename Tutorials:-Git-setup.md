@@ -12,6 +12,14 @@ Git is a version control tool, that allows you to develop and share code with a 
 * Email, serves as a key <br/>
     * `git config --global user.email "email@example.com"`
 
+# Downloading the data 
+
+This tutorial walks you through copying the data to your local machine. 
+
+1. Open terminal 
+2. Make a directory called pyPR, and move to the directory. 
+3. `git clone https://github.com/cmoeckel91/pyPR.git `
+
 # Setup access  
 * Generate a SSH-key and forward it to Chris, so I can give you access 
     * `ssh-keygen -t rsa -b 4096 -C "email@example.com"`
