@@ -19,13 +19,11 @@ To get started introduce often used functionalities:<br/>
 `Jupiter.ephemeris(tstart,tend,nstep)`<br/>
 `Jupiter.casamodel(nu,T,p,beamsize)`<br/>
 
-# Generate a general model 
-`tstart = '2017-02-02 08:24'`<br/>
-`tend = '2017-02-02 08:25'`<br/>
-`nstep = 1; `<br/>
-`nu = 22e9; T = 132.7; p = np.array([0.075,0.065]); beamsize = 0.8`<br/>
+# Generate a general model in brightness temperature  
+The imsize decides the pixel count of the model, whereas the scalefactor (between 0<x<1 determines the fraction of the planet). The results are stored in <Planet>.generalmodel. 
+`nu = 22e9; T = 132.7; p = np.array([0.075,0.065]); imsize = 1000; sfactor = 0.3 `<br/>
 `Jupiter.ephemeris(tstart,tend,nstep)`<br/>
-`Jupiter.casamodel(nu,T,p,beamsize)`<br/>
+`Jupiter.generalmodel(nu,T,p,imsize,sfactor,rotation = False)`<br/>
 
 # Plot the model 
 `Jupiter.plotmodel(Jupiter.model)`<br/>
