@@ -8,8 +8,8 @@ This wiki contains workflows, tutorials, tips and tricks for working with radio 
 # Quick links:
 
 ## Git
-[[Tutorials: Git setup]] How to setup your git for the first time <br/>
-[[Tutorials: Get started]] How to setup your git for the first time 
+[[Tutorials: Git setup]] How to setup your git for the first time and how to download the data to your local directory <br/>
+[[Tutorials: Get started ]] How to use the functionality of this library
 
 ## Wiki 
 [[Tutorials: Wiki cheatsheet]] How to edit the wiki entries 
