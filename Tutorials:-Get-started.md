@@ -41,7 +41,7 @@ The imsize decides the pixel count of the model, whereas the scalefactor (betwee
 `plt.show()`<br/>
 
 # Export a fits file 
-`outfile = 'output'.fits`<br/>
+`outfile = 'output' + '.fits'`<br/>
 `hdu_out[0].data = Jupiter.model`<br/>
 `hdu_out[0].writeto(outfile, overwrite=True)`<br/>
 `print('Model written to ', outfile)`<br/>
