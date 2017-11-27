@@ -9,7 +9,7 @@ This wiki contains workflows, tutorials, tips and tricks for working with radio 
 
 ## Git
 [[Tutorials: Git setup]] How to setup your git for the first time <br/>
-[[Tutorials: get started]] How to setup your git for the first time 
+[[Tutorials: Get started]] How to setup your git for the first time 
 
 ## Wiki 
 [[Tutorials: Wiki cheatsheet]] How to edit the wiki entries 
