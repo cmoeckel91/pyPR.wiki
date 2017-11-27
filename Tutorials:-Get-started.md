@@ -35,9 +35,9 @@ The imsize decides the pixel count of the model, whereas the scalefactor (betwee
 `N = Jupiter.model.shape[0]`<br/>
 `plt.plot(Jupiter.model[:,np.int(N/2)],label=('North-South'))`<br/>
 `plt.plot(Jupiter.model[np.int(N/2),:],label=('East-West'))`<br/>
-`plt.legend()`
-`plt.ylabel('Brightness temperature')`
+`plt.legend()``<br/>
+`plt.ylabel('Brightness temperature')``<br/>
 `plt.ion()`<br/>
-`plt.show()`
+`plt.show()``<br/>
 
 
