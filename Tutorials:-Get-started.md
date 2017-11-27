@@ -38,10 +38,10 @@ The imsize decides the pixel count of the model, whereas the scalefactor (betwee
 `plt.legend()``<br/>
 `plt.ylabel('Brightness temperature')``<br/>
 `plt.ion()`<br/>
-`plt.show()``<br/>
+`plt.show()`<br/>
 
 # Export a fits file 
-outfile = 'output'.fits
-hdu_out[0].data = Jy_jupiter
-t[0].writeto(outfile, overwrite=True)
-print('Model written to ', outfile)
+`outfile = 'output'.fits`<br/>
+`hdu_out[0].data = Jupiter.model`<br/>
+`hdu_out[0].writeto(outfile, overwrite=True)`<br/>
+`print('Model written to ', outfile)`<br/>
