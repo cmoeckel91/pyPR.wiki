@@ -7,8 +7,6 @@ Open python/Ipython ideally <br/>
 `ipython`
 
 To get started introduce often used functionalities:<br/> 
-`import numpy as np ` <br/>
-`import matplotlib.pyplot as plt `<br/>
 `import pyPR ` <br/>
 `from pyPR import PlanetGeometry `<br/>
 `Jupiter = PlanetGeometry.Planet('Jupiter')`<br/>
@@ -30,4 +28,13 @@ To get started introduce often used functionalities:<br/>
 
 # Plot the model 
 `Jupiter.plotmodel(Jupiter.model)`<br/>
+
+# Produce a cut through the model 
+`import numpy as np ` <br/>
+`import matplotlib.pyplot as plt `<br/>
+`N = Jupiter.model.shape[0]`<br/>
+`plt.plot(Jupiter.model[:,np.int(N/2)])`<br/>
+`plt.ion()`
+`plt.show()`
+
 
