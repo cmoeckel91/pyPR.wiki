@@ -7,7 +7,7 @@ Open python/Ipython ideally <br/>
 `ipython`
 
 To get started introduce often used functionalities:<br/> 
-`import numpy as np ` <br/>
+`import numpy as np` <br/>
 `import pyPR ` <br/>
 `from pyPR import PlanetGeometry `<br/>
 `Jupiter = PlanetGeometry.Planet('Jupiter')`<br/>
