@@ -23,9 +23,9 @@ To get started introduce often used functionalities:<br/>
 This functionally generates a model in units of brightness temperature for the given imsize and scalefactor parameters. <br/>
 The imsize decides the pixel count of the model, whereas the scalefactor (between 0<x<1) determines the fraction of the planet. The results are stored in <Planet>.generalmodel.<br/>  
 `nu = 22e9; T = 132.7; p = np.array([0.075,0.065]); imsize = 1000; sfactor = 0.3 `<br/>
-`Jupiter.radius = np. array([ 71492.,  66854.,  71492.])`
-
+`Jupiter.radius = np. array([ 71492.,  66854.,  71492.])`<br/>
 `Jupiter.generalmodel(nu,T,p,imsize,sfactor,rotation = False)`<br/>
+`Jupiter.plotmodel(Jupiter.genmodel)`<br/>
 
 # Plot the model 
 `Jupiter.plotmodel(Jupiter.model)`<br/>
