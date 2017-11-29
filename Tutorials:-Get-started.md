@@ -9,8 +9,8 @@ Open python/Ipython ideally <br/>
 To get started introduce often used functionalities:<br/> 
 `import numpy as np` <br/>
 `import pyPR ` <br/>
-`from pyPR import PlanetGeometry `<br/>
-`Jupiter = PlanetGeometry.Planet('Jupiter')`<br/>
+`from pyPR.PlanetGeometry import Planet `<br/>
+`Jupiter = Planet('Jupiter')`<br/>
 # Generate the model for CASA
 `tstart = '2017-02-02 08:24'`<br/>
 `tend = '2017-02-02 08:25'`<br/>
