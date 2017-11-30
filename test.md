@@ -39,8 +39,8 @@ The imsize decides the pixel count of the model, whereas the scalefactor (betwee
 
 `nu = 22e9; T = 132.7; p = np.array([0.075,0.065]);`<br/>
 `imsize = 1000; planetsize = 100;`<br/>
-`Model.parameter(nu,T,p,)`<br/>
-`Model.gen_general(imsize,planetsize)`<br/>
+`GenModel.parameter(nu,T,p,)`<br/>
+`GenModel.gen_general(imsize,planetsize)`<br/>
 
 # Plot the model 
 `Jupiter.Model.plot())`<br/>
