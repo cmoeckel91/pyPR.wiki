@@ -1,7 +1,7 @@
 
 To get started introduce often used functionalities:<br/> 
-`import numpy as np` <br/>
-`import pyPR ` <br/>
+`import numpy as np`<br/>
+`import pyPR `<br/>
 `from pyPR.PlanetGeometry import Planet, Model `<br/>
 `Jupiter = Planet('Jupiter')`<br/>
 
