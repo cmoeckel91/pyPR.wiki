@@ -1,7 +1,9 @@
-Minimum working example (MWE) with example value: 
+Minimum working example (mwe) with example value for Jan 2017: 
 
 `from pyPR.PlanetGeometry import Planet, Model `<br/>
-`Jupiter.MWE()`
+`Jupiter.mwe()`<br/>
+`Jupiter.initmodel('Model')`<br/>
+`Jupiter.Model.mwe`<br/>
 
 
 To get started introduce often used functionalities:<br/> 
