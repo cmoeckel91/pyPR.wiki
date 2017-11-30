@@ -12,8 +12,8 @@ To get started introduce often used functionalities:<br/>
 `nstep = 1; `<br/>
 `nu = 22e9; T = 132.7; p = np.array([0.075,0.065]); beamsize = 0.8`<br/>
 `Jupiter.ephemeris(tstart,tend,nstep)`<br/>
-`Jupiter.initmodel()` <br/>
-`Jupiter.casamodel(nu,T,p,beamsize)`<br/>
+`Jupiter.initmodel('Model')` <br/>
+`Jupiter.Model.gen_casa(nu,T,p,beamsize)`<br/>
 
 # Generate a general model 
 This functionally generates a model in units of brightness temperature for the given imsize and scalefactor parameters. <br/>
