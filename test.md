@@ -1,3 +1,8 @@
+Minimum working example (MWE) with example value: 
+
+`from pyPR.PlanetGeometry import Planet, Model `<br/>
+`Jupiter.MWE()`
+
 
 To get started introduce often used functionalities:<br/> 
 `import numpy as np`<br/>
