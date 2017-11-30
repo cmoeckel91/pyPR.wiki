@@ -8,6 +8,7 @@ Example values, for X-band, in January 2017.
 `Jupiter.Model.mwe()`<br/>
 `Jupiter.Model.plot()`<br/>
 
+# Basic functionalities
 To get started introduce often used functionalities:<br/> 
 `import numpy as np`<br/>
 `import pyPR `<br/>
