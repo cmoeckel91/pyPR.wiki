@@ -37,10 +37,11 @@ The imsize decides the pixel count of the model, whereas the scalefactor (betwee
 `ob_lat = np.array([-3.4]); np_ang = np.array([23.226])`<br/> 
 `GenModel.gen_casa_input(ang_diam,radius,ob_lat,np_ang)`<br/> 
 
-`nu = 22e9; T = 132.7; p = np.array([0.075,0.065]); imsize = 1000; sfactor = 0.3 `<br/>
-`Jupiter.radius = np. array([ 71492.,  66854.,  71492.])`<br/>
-`Jupiter.generalmodel(nu,T,p,imsize,sfactor,rotation = False)`<br/>
-`Jupiter.plotmodel(Jupiter.genmodel)`<br/>
+`nu = 22e9; T = 132.7; p = np.array([0.075,0.065]); sfactor = 0.3 `<br/>
+`imsize = 1000; planetsize = 100;`<br/>
+`Model.parameter(nu,T,p,)`<br/>
+`Model.gen_general()`<br/>
+`Model.gen_general()`<br/>
 
 # Plot the model 
 `Jupiter.Model.plot())`<br/>
