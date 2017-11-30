@@ -13,7 +13,7 @@ To get started introduce often used functionalities:<br/>
 `Jupiter.ephemeris(tstart,tend,nstep)`<br/>
 `Jupiter.initmodel('Model')` <br/>
 `nu = 22e9; T = 132.7; p = np.array([0.075,0.065]); beamsize = 0.8`<br/>
-`Jupiter.model.parameter(nu,T,p,)`
+`Jupiter.model.parameter(nu,T,p,)`<br/>
 `Jupiter.Model.gen_casa(beamsize)`<br/>
 
 # Generate a general model 
