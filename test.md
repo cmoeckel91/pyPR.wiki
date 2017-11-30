@@ -22,7 +22,7 @@ The imsize decides the pixel count of the model, whereas the scalefactor (betwee
 `import numpy as np`<br/>
 `import pyPR`<br/>
 `from pyPR.PlanetGeometry import Planet, Model`<br/>
-`Model = Model('Jupiter')`<br/> 
+`GenModel = Model('Jupiter')`<br/> 
 `ang_diam = 40; R = np.array([ 71492.,  66854.,  71492.]);`<br/> 
 `ob_lat = -3.4; np_ang = 23.226`<br/> 
 `Model.gen_casa_input(self, ang_diam,radius,ob_lat,np_ang)`<br/> 
