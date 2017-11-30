@@ -2,7 +2,7 @@
 To get started introduce often used functionalities:<br/> 
 `import numpy as np` <br/>
 `import pyPR ` <br/>
-`from pyPR.PlanetGeometry import Planet `<br/>
+`from pyPR.PlanetGeometry import Planet, Brightness_Model `<br/>
 `Jupiter = Planet('Jupiter')`<br/>
 
 
