@@ -14,6 +14,7 @@ To get started introduce often used functionalities:<br/>
 `Jupiter.Model.parameter(nu,T,p,)`<br/>
 `Jupiter.Model.gen_casa(beamsize)`<br/>
 
+
 # Generate a general model 
 This functionally generates a model in units of brightness temperature for the given imsize and scalefactor parameters. <br/>
 The imsize decides the pixel count of the model, whereas the scalefactor (between 0<x<1) determines the fraction of the planet. The results are stored in <Planet>.genmodel.<br/>  
@@ -23,7 +24,10 @@ The imsize decides the pixel count of the model, whereas the scalefactor (betwee
 `Jupiter.plotmodel(Jupiter.genmodel)`<br/>
 
 # Plot the model 
-`Jupiter.plotmodel(Jupiter.model)`<br/>
+`Jupiter.Model.plot())`<br/>
+
+# Export the model 
+`Jupiter.Model.exportasfits(<outputname>))`<br/>
 
 # Produce a cut through the model 
 `import matplotlib.pyplot as plt `<br/>
