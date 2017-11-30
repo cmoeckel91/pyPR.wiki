@@ -1,4 +1,5 @@
-Minimum working example (mwe) with example value for Jan 2017: 
+# Minimum working example (mwe) 
+Example values, for X-band, in January 2017.  
 
 `from pyPR.PlanetGeometry import Planet, Model `<br/>
 `Jupiter = Planet('Jupiter')`<br/>
