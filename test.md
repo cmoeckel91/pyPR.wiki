@@ -5,10 +5,10 @@ To get started introduce often used functionalities:<br/>
 `from pyPR.PlanetGeometry import Planet, Model `<br/>
 `tstart = '2017-02-02 08:24'; tend = '2017-02-02 08:25';nstep = 1;`<br/>
 `Jupiter = Planet('Jupiter')`<br/>
+`Jupiter.ephemeris(tstart,tend,nstep)`<br/>
 
 
 # Generate the model for CASA
-`Jupiter.ephemeris(tstart,tend,nstep)`<br/>
 `Jupiter.initmodel('Model')` <br/>
 `nu = 22e9; T = 132.7; p = np.array([0.075,0.065]); beamsize = 0.8`<br/>
 `Jupiter.Model.parameter(nu,T,p,)`<br/>
