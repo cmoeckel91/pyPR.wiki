@@ -51,7 +51,7 @@ The imsize decides the pixel count of the model, whereas the scalefactor (betwee
 
 # Produce a cut through the model 
 `import matplotlib.pyplot as plt `<br/>
-`N = Jupiter.Model.model[0]`<br/>
+`N = Jupiter.Model.model.shape[0]`<br/>
 `plt.plot(Jupiter.model[:,np.int(N/2)],label=('North-South'))`<br/>
 `plt.plot(Jupiter.model[np.int(N/2),:],label=('East-West'))`<br/>
 `plt.legend()``<br/>
