@@ -5,7 +5,7 @@ Minimum working example (mwe) with example value for Jan 2017:
 `Jupiter.mwe()`<br/>
 `Jupiter.initmodel('Model')`<br/>
 `Jupiter.Model.mwe()`<br/>
-
+`Jupiter.Model.plot()`<br/>
 
 To get started introduce often used functionalities:<br/> 
 `import numpy as np`<br/>
