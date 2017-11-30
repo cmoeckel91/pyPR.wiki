@@ -9,7 +9,7 @@ Example values, for X-band, in January 2017.
 `Jupiter.Model.plot()`<br/>
 
 # Basic functionalities
-To get started introduce often used functionalities:<br/> 
+To get started initiate a class called Jupiter:<br/> 
 `import numpy as np`<br/>
 `import pyPR `<br/>
 `from pyPR.PlanetGeometry import Planet, Model `<br/>
