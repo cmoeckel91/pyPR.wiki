@@ -19,6 +19,7 @@ To get started initiate a class called Jupiter:<br/>
 
 
 # Generate the model for CASA
+Generate a model of the Jupiter brightness, and let pyPR compute the idea size for CASA clean. Use the `setimsize` keyword 
 `Jupiter.initmodel('Model')` <br/>
 `nu = 22e9; T = 132.7; p = np.array([0.075,0.065]); beamsize = 0.8`<br/>
 `Jupiter.Model.parameter(nu,T,p,)`<br/>
