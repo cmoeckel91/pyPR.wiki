@@ -1,8 +1,12 @@
 The official documentation can be found in astropy-[webpage](http://docs.astropy.org/en/stable/io/fits/)
 
+
 #
 `from astropy.io import fits`<br/> 
 `hdulist = fits.open('input.fits')`<br/> 
+
+
+`hdulist.close()`
 
 # Export a fits file 
 `from astropy.io import fits`<br/>
@@ -10,3 +14,6 @@ The official documentation can be found in astropy-[webpage](http://docs.astropy
 `pathout = 'outputname' + '.fits'`<br/>
 `hdu_out.writeto(outfile, overwrite=True)`<br/>
 `print('Model written to ', pathou)`<br/>
+
+# Dealing with the header 
+An overview of the header can be found on [Astroplate](https://www.plate-archive.org/wiki/index.php/FITS_header_format)
