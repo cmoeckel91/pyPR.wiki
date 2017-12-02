@@ -11,7 +11,6 @@ Example values, for X-band, in January 2017.
 # Basic functionalities
 To get started initiate a class called Jupiter:<br/> 
 `import numpy as np`<br/>
-`import pyPR `<br/>
 `from pyPR.PlanetGeometry import Planet, Model `<br/>
 `tstart = '2017-02-02 08:24'; tend = '2017-02-02 08:25';nstep = 1;`<br/>
 `Jupiter = Planet('Jupiter')`<br/>
