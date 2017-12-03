@@ -23,20 +23,17 @@ Generate a model of the Jupiter brightness, and let pyPR compute the idea size f
 `Jupiter.Model.gen_casa(nu,T,p,beamsize)`<br/>
 
 
-# Generate a general model 
+# Generate a general model without internet access
 This functionally generates a model in units of brightness temperature for the given imsize and scalefactor parameters. <br/>
 The imsize decides the pixel count of the model, whereas the scalefactor (between 0<x<1) determines the fraction of the planet. <br/>  
 
 `from pyPR.PlanetGeometry import *`<br/>
 `GenModel = Model('Jupiter')`<br/> 
-`ang_diam = 40; radius = np.array([ 71492.,  66854.,  71492.]);`<br/> 
-`ob_lat = np.array([-3.4]); np_ang = np.array([23.226])`<br/> 
-`GenModel.gen_casa_input(ang_diam,radius,ob_lat,np_ang)`<br/> 
+`radius = np.array([ 71492.,  66854.,  71492.]); `<br/>   
 `nu = 22e9; T = 132.7; p = np.array([0.075,0.065]);`<br/>
-
-`imsize = 1000; planetsize = 100;`<br/>
-`GenModel.gen_general(nu,T,p,radius, imsize,planetsize)`<br/>
-`GenModel.plot()`<br/>
+`imsize = 1000; planetsize = 1000`<br/>
+`GenModel.gen_general(nu,T,p,radius,imsize,planetsize)`<br/>
+`GenModel.plot(GenModel.data)`<br/>
 
 # Plot the model 
 `Jupiter.Model.plot()`<br/>
