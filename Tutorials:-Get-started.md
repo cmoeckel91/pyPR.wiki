@@ -39,7 +39,7 @@ The imsize decides the pixel count of the model, whereas the scalefactor (betwee
 `Jupiter.Model.plot()`<br/>
 
 # Export the model 
-`Jupiter.Model.exportasfits(<outputname>))`<br/>
+`Jupiter.Model.exportasfits(Jupiter.Model.data, 'output'))`<br/>
 
 # Produce a cut through the model 
 `import numpy as np`<br/>
