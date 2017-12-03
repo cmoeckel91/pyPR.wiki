@@ -21,9 +21,7 @@ Generate a model of the Jupiter brightness, and let pyPR compute the idea size f
 * `psfsampling = 5` This sets the sampling for the beam, the higher, the more sampling per beam 
 * `setimsize = 1000` Instead of computing an appropriate image size, this keywords let's you set pre-define the size. 
 * `Jansky = False` Output the model in brightness temperature. By default the model outputs in Jansky/beam
-
-
-Use the `setimsize` keyword.<br/> 
+ 
 `Jupiter.initmodel('Model')` <br/>
 `nu = 22e9; T = 132.7; p = np.array([0.075,0.065]); beamsize = 0.8`<br/>
 `Jupiter.Model.gen_casa(nu,T,p,beamsize)`<br/>
