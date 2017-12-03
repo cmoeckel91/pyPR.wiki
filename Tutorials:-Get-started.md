@@ -25,7 +25,7 @@ Generate a model of the Jupiter brightness, and let pyPR compute the idea size f
 
 
 # Plot the model 
-`Jupiter.Model.plot()`<br/>
+`Jupiter.Model.plot(Jupiter.Model.data)`<br/>
 
 # Export the model 
 `Jupiter.Model.exportasfits(Jupiter.Model.data, 'output'))`<br/>
