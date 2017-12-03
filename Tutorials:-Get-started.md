@@ -33,8 +33,8 @@ The imsize decides the pixel count of the model, whereas the scalefactor (betwee
 `ob_lat = np.array([-3.4]); np_ang = np.array([23.226])`<br/> 
 `GenModel.gen_casa_input(ang_diam,radius,ob_lat,np_ang)`<br/> 
 
-`nu = 22e9; T = 132.7; p = np.array([0.075,0.065]);`<br/>
-``
+`nu = 22e9; T = 132.7; p = np.array([0.075,0.065]);radius = np.array([ 71492.,  66854.,  71492.])`<br/>
+
 `imsize = 1000; planetsize = 100;`<br/>
 `GenModel.gen_general(nu,T,p,radius, imsize,planetsize)`<br/>
 `GenModel.plot()`<br/>
