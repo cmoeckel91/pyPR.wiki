@@ -37,7 +37,7 @@ alternatively for a custome imagesize in brightness units <br/>
 `Jupiter.Model.plot(Jupiter.Model.data)`<br/>
 
 # Export the model 
-`Jupiter.Model.exportasfits(Jupiter.Model.data, 'output'))`<br/>
+`Jupiter.Model.exportasfits(Jupiter.Model.data, 'output',units = 'Jy/pixel'))`<br/>
 
 # Produce a cut through the model 
 `import numpy as np`<br/>
