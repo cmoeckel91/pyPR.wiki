@@ -28,7 +28,8 @@ Use the `setimsize` keyword.<br/>
 `nu = 22e9; T = 132.7; p = np.array([0.075,0.065]); beamsize = 0.8`<br/>
 `Jupiter.Model.gen_casa(nu,T,p,beamsize)`<br/>
 
-alternatively for a custome imagesize
+alternatively for a custome imagesize in brightness units <br/>
+`Jupiter.Model.gen_casa(nu,T,p,beamsize,setimsize = 1000, Jansky = False)`<br/>
 
 
 
