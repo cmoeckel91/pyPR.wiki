@@ -20,8 +20,7 @@ To get started initiate a class called Jupiter:<br/>
 Generate a model of the Jupiter brightness, and let pyPR compute the idea size for CASA clean. Use the `setimsize` keyword.<br/> 
 `Jupiter.initmodel('Model')` <br/>
 `nu = 22e9; T = 132.7; p = np.array([0.075,0.065]); beamsize = 0.8`<br/>
-`Jupiter.Model.parameter(nu,T,p,)`<br/>
-`Jupiter.Model.gen_casa(beamsize)`<br/>
+`Jupiter.Model.gen_casa(nu,T,p,beamsize)`<br/>
 
 
 # Generate a general model 
@@ -35,9 +34,9 @@ The imsize decides the pixel count of the model, whereas the scalefactor (betwee
 `GenModel.gen_casa_input(ang_diam,radius,ob_lat,np_ang)`<br/> 
 
 `nu = 22e9; T = 132.7; p = np.array([0.075,0.065]);`<br/>
+``
 `imsize = 1000; planetsize = 100;`<br/>
-`GenModel.parameter(nu,T,p,)`<br/>
-`GenModel.gen_general(imsize,planetsize)`<br/>
+`GenModel.gen_general(nu,T,p,radius, imsize,planetsize)`<br/>
 `GenModel.plot()`<br/>
 
 # Plot the model 
