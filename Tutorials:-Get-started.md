@@ -17,10 +17,18 @@ To get started initiate a class called Jupiter:<br/>
 
 
 # Generate the model for CASA
-Generate a model of the Jupiter brightness, and let pyPR compute the idea size for CASA clean. Use the `setimsize` keyword.<br/> 
+Generate a model of the Jupiter brightness, and let pyPR compute the idea size for CASA clean. The beamsize is used to determine the pixel-to-arcsecond conversion sampling about 5 pixels in the main beam. The following keywords can be updated in gen_cas <br/> 
+* `psfsampling = 5` This sets the sampling for the beam, the higher, the more sampling per beam 
+* `setimsize = 1000` Instead of computing an appropriate image size, this keywords let's you set pre-define the size. 
+* `Jansky = False` Output the model in brightness temperature. By default the model outputs in Jansky/beam
+
+
+Use the `setimsize` keyword.<br/> 
 `Jupiter.initmodel('Model')` <br/>
 `nu = 22e9; T = 132.7; p = np.array([0.075,0.065]); beamsize = 0.8`<br/>
 `Jupiter.Model.gen_casa(nu,T,p,beamsize)`<br/>
+
+alternatively for a custome imagesize
 
 
 
