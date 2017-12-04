@@ -20,7 +20,7 @@ To get started initiate a class called Jupiter for a given observation time (or 
 `Jupiter = Planet('Jupiter')`<br/>
 `Jupiter.ephemeris(tobs)`<br/>
 
-# Generate the model for CASA
+# Generate a model for CASA
 Generate a model of the Jupiter brightness, and let pyPR compute the idea size for CASA clean. The beamsize is used to determine the pixel-to-arcsecond conversion sampling about 5 pixels in the main beam. The following keywords can be updated in gen_cas <br/> 
 * `psfsampling = 5` This sets the sampling for the beam, the higher, the more sampling per beam 
 * `setimsize = 1000` Instead of computing an appropriate image size, this keywords let's you set pre-define the size. 
