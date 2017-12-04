@@ -11,10 +11,11 @@ Example values, for X-band, in January 2017.
 # Basic functionalities
 To get started initiate a class called Jupiter:<br/> 
 `from pyPR.PlanetGeometry import * `<br/>
-`tstart = '2017-02-02 08:24'; tend = '2017-02-02 08:25';nstep = 1;`<br/>
+`tstart = '2017-02-02 07:32:49'; tend = '2017-02-02 07:32:50';nstep = 1;`<br/>
 `Jupiter = Planet('Jupiter')`<br/>
 `Jupiter.ephemeris(tstart,tend,nstep)`<br/>
 
+07:32:49
 
 # Generate the model for CASA
 Generate a model of the Jupiter brightness, and let pyPR compute the idea size for CASA clean. The beamsize is used to determine the pixel-to-arcsecond conversion sampling about 5 pixels in the main beam. The following keywords can be updated in gen_cas <br/> 
