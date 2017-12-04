@@ -1,4 +1,21 @@
 # Clean, Clean, TClean
 
-1. Create a limb darkened model in python with corresponding properties: 
-    * [Tutorials: Get started]
+## Check for additional sources in the map 
+1. In CASA run a `tclean` to determine the appropriate beamsize, it will be given in the logger. 
+2. Create a limb darkened model in python with corresponding properties: 
+    * Determine the time of the observation, and the beamsize 
+    * Follow the steps in [[Tutorials: Get started]] to create model including the header 
+    * Use the flag `setimsize = 3000` to create model that includes a large part of the background 
+3. Import the model in CASA using `importfits` 
+4. Make a copy of the measurement set with an empty model column (model column cannot be overwritten) 
+5. Transfer the model in the fourier space and store it in the measurement set using CASA's `ft` 
+6. Subtract the model from the data using CASA `uvsub` 
+7. Run a test in CASA -`tclean` with `niter = 1` to test the agreement between model and data 
+8. Return to python and use the `<Planet>.<Model>.shift(data,dx,dy)` functionality to shift the model accordingly by dx and dy pixel. 
+9. Repeat steps 2-6 
+10. Run tclean: 
+     * `niter ~ 5000` 
+     * set the cell size according to pyPR prediction (beamsize/psfsampling) 
+     * Multiscale cleaning = [0,3,10,30]
+     * User mask set to interactive 
+11. Use CASA's `viewer` to analyze the .image output 
