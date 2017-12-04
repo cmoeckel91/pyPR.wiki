@@ -1,12 +1,15 @@
 # Minimum working example (mwe) 
-Example values, for X-band, in January 2017.  
+Generate and plot a model, to test the functionality for the following preset values:
 
-`from pyPR.PlanetGeometry import Planet, Model `<br/>
-`Jupiter = Planet('Jupiter')`<br/>
-`Jupiter.mwe()`<br/>
-`Jupiter.initmodel('Model')`<br/>
-`Jupiter.Model.mwe()`<br/>
-`Jupiter.Model.plot()`<br/>
+* `planetname = 'Jupiter'` 
+* `tobs='2017-02-02 06:32:49'`
+* `nu = 22e9; T = 132.7; `p = np.array([0.075,0.065]);`
+* `beamsize = 0.7`
+
+Each of the above arguments can be modified, if no entries are given to mwe, the function uses above arguments. <br/>
+
+`from pyPR.PlanetGeometry import * `<br/>
+`mwe() # Generates a planet brightness model`<br/>
 
 # Basic functionalities
 To get started initiate a class called Jupiter.  <br/> 
