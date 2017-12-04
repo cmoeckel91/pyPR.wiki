@@ -19,3 +19,6 @@
      * Multiscale cleaning = [0,3,10,30]
      * User mask set to interactive 
 11. Use CASA's `viewer` to analyze the .image output 
+
+
+## Self calibration of the data
