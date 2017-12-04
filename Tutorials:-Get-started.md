@@ -11,8 +11,8 @@ Each of the above arguments can be modified, if no entries are given to mwe, the
 `from pyPR.PlanetGeometry import * `<br/>
 `mwe() # Generates a planet brightness model`<br/>
 
-# Basic functionalities
-To get started initiate a class called Jupiter.  <br/> 
+# Advanced functionalities
+To get started initiate a class called Jupiter for a given observation time (or observation range).  <br/> 
 `from pyPR.PlanetGeometry import * `<br/>
 `tobs = '2017-02-02 06:32:49'`<br/>
 `Jupiter = Planet('Jupiter')`<br/>
