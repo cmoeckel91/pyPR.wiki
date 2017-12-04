@@ -34,7 +34,7 @@ alternatively for a custome image size in units brightness temperature <br/>
 `Jupiter.Model.plot(Jupiter.Model.data)`<br/>
 
 # Export the model 
-`Jupiter.Model.exportasfits(Jupiter.Model.data, 'output',units = 'Jy/pixel')`<br/>
+`Jupiter.Model.exportasfits(Jupiter.Model.data, exportname = 'output',units = 'Jy/pixel')`<br/>
 
 # Produce a cut through the model 
 `import numpy as np`<br/>
