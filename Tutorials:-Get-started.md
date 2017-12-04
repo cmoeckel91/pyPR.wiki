@@ -29,12 +29,12 @@ Generate a model of the Jupiter brightness, and let pyPR compute the idea size f
 * `Jansky = False` Output the model in brightness temperature. By default the model outputs in Jansky/beam
  
 `Jupiter.initmodel('Model')` <br/>
-`nu = 22e9; T = 132.7; p = np.array([0.075,0.065]); bsize = 0.7`<br/>
-`Jupiter.Model.gen_casa(nu,T,p,beamsize = bsize)`<br/>
+`nu = 22e9; T = 132.7; p = np.array([0.075,0.065]); beam = 0.7`<br/>
+`Jupiter.Model.gen_casa(nu,T,p,beamsize = beam)`<br/>
 <br/>
 
 alternatively for a custome image size in units brightness temperature.  <br/>
-`Jupiter.Model.gen_casa(nu,T,p,beamsize,setimsize = 1000, Jansky = False)`<br/>
+`Jupiter.Model.gen_casa(nu,T,p,beamsize = beam,setimsize = 1000, Jansky = False)`<br/>
 
 
 
