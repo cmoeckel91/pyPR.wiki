@@ -1,10 +1,12 @@
 # Minimum working example (mwe) 
 Generate and plot a model, to test the functionality for the following preset values:
 
-* `planetname = 'Jupiter'` 
-* `tobs='2017-02-02 06:32:49'`
-* `nu = 22e9; T = 132.7; `p = np.array([0.075,0.065]);`
-* `beamsize = 0.7`
+* `planetname = 'Jupiter' # Planet name` 
+* `tobs='2017-02-02 06:32:49' # Observation time`
+* `nu = 22e9; # (Hz) Observation frequency` 
+* T = 132.7; # (K) Disk averaged brightness temperature`
+* p = np.array([0.075,0.065]) # (-) Limb darkening coefficient E-W, N-S`
+* `beamsize = 0.7 # Beamsize used for determining the resolution`
 
 Each of the above arguments can be modified, if no entries are given to mwe, the function uses above arguments. <br/>
 
