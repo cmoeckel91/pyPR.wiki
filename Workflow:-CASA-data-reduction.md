@@ -2,34 +2,34 @@
 
 ## Check for additional sources in the map 
 1. In CASA run a `tclean` to determine the appropriate beamsize, it will be given in the logger. 
-2. Create a limb darkened model in python with corresponding properties: 
-    * Determine the time of the observation, and the beamsize 
+2. Create a limb-darkened model in python with corresponding properties: 
+    * Determine the time of the observation, and the beam size 
     * Follow the steps in [[Tutorials: Get started]] to create model including the header 
     * Use the flag `setimsize = 3000` to create model that includes a large part of the background 
 3. Import the model in CASA using `importfits` 
 4. Make a copy of the measurement set with an empty model column (model column cannot be overwritten) 
-5. Transfer the model in the fourier space and store it in the measurement set using CASA's `ft` 
+5. Transfer the model in the Fourier space and store it in the measurement set using CASA's `ft` 
 6. Subtract the model from the data using CASA `uvsub` 
 7. Run a test in CASA -`tclean` with `niter = 1` to test the agreement between model and data 
 8. Return to python and use the `<Planet>.<Model>.shift(data,dx,dy)` functionality to shift the model accordingly by dx and dy pixel. 
 9. Repeat steps 2-6 
 10. Run tclean: 
      * `niter ~ 5000` 
-     * set the cell size according to pyPR prediction (beamsize/psfsampling) 
+     * set the cell size according to pyPR prediction (beam size/psfsampling) 
      * Multiscale cleaning = [0,3,10,30]
      * User mask set to interactive 
 11. Use CASA's `viewer` to analyze the .image output 
 
 
-## Self calibration of the data
+## Self-calibration of the data
 Copy the data from the time&frequency-averaged measurement set. It seems like you cannot overwrite a model, so it is better to copy the original data. 
 
 1. Make model of the planet using, remember the size of the model and the corresponding imsize 
-2. Copy the limb-darkened model in the model column of the measurement set by running [importfits](https://casa.nrao.edu/casadocs-devel/stable/global-task-list/task_importfits/about) and then running [ft](https://casa.nrao.edu/Release3.3.0/docs/UserMan/UserManse31.html) which stores the fourier transformed model in the column. 
+2. Copy the limb-darkened model in the model column of the measurement set by running [importfits](https://casa.nrao.edu/casadocs-devel/stable/global-task-list/task_importfits/about) and then running [ft](https://casa.nrao.edu/Release3.3.0/docs/UserMan/UserManse31.html) which stores the Fourier transformed model in the column. 
 3. Run gaincal to correct phases:
-    * solint: The time to average the fluctuations over. Start with ~scan length (~5 minutes), successively decrease (by factor of 2) until about 10-20 seconds. At too low values, the will not be a solution. 
+    * solint: The time to average the fluctuations over. Start with ~scan length (~5 minutes), successively decrease (by a factor of 2) until about 10-20 seconds. At too low values, the will not be a solution. 
     * calmode: Always use phase, amplitude calibration can cause considerable artifacts 
-    * gaintype: Chose which polarizations to use. Generally for unpolarized data, you can combine them ('T'), otherwise use option ('G'). 
+    * gaintype: Chose which polarizations to use. Generally, for unpolarized data, you can combine them ('T'), otherwise use option ('G'). 
     * refant: Reference antenna, generally chose an antenna in the center.
     * combine: Atmospheric delays are frequency dependent, so it is not a good idea to combine them.  
  
