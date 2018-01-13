@@ -29,5 +29,6 @@ Copy the data from the time&frequency-averaged measurement set. It seems like yo
 3. Run gaincal to correct phases:
     * solint: The time to average the fluctuations over. Start with ~scan length (~5 minutes), successively decrease (by factor of 2) until about 10-20 seconds. At too low values, the will not be a solution. 
     * calmode: Always use phase, amplitude calibration can cause considerable artifacts 
-    * gaintype: Chose which polarizations to use. Generally for unpolarized data, you can combine them ('T'), otherwise use option ('G')
+    * gaintype: Chose which polarizations to use. Generally for unpolarized data, you can combine them ('T'), otherwise use option ('G'). 
+    * refant: Reference antenna, generally chose an antenna in the center.
  
