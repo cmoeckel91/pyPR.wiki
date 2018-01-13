@@ -31,6 +31,7 @@ Copy the data from the time&frequency-averaged measurement set. It seems like yo
     * calmode: Always use phase, amplitude calibration can cause considerable artifacts 
     * gaintype: Chose which polarizations to use. Generally for unpolarized data, you can combine them ('T'), otherwise use option ('G'). 
     * refant: Reference antenna, generally chose an antenna in the center.
+    * combine: Atmospheric delays are frequency dependent, so it is not a good idea to combine them.  
  
 Other great resources: 
 * [NRAO presentation](https://science.nrao.edu/facilities/alma/naasc-workshops/nrao-cd-wm16/Selfcal_Madison.pdf) with walkthrough 
