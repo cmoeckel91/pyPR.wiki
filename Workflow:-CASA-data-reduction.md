@@ -32,7 +32,7 @@ Copy the data from the time&frequency-averaged measurement set. It seems like yo
     * gaintype: Chose which polarizations to use. Generally, for unpolarized data, you can combine them ('T'), otherwise use option ('G'). 
     * refant: Reference antenna, generally chose an antenna in the center.
     * combine: Atmospheric delays are frequency dependent, so it is not a good idea to combine them.  
- 
+4. Observe the performance using plotcal. Phase variations should vary smoothly, otherwise it indicates bad data. 
 Other great resources: 
 * [NRAO presentation](https://science.nrao.edu/facilities/alma/naasc-workshops/nrao-cd-wm16/Selfcal_Madison.pdf) with walkthrough 
 * [Casa guides](https://casaguides.nrao.edu/index.php/Self-Calibration_Template) has template available 
