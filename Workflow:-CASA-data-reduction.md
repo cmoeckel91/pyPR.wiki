@@ -27,7 +27,7 @@ Copy the data from the time&frequency-averaged measurement set. It seems like yo
 1. Make model of the planet using, remember the size of the model and the corresponding imsize 
 2. Copy the limb-darkened model in the model column of the measurement set by running [importfits](https://casa.nrao.edu/casadocs-devel/stable/global-task-list/task_importfits/about) and then running [ft](https://casa.nrao.edu/Release3.3.0/docs/UserMan/UserManse31.html) which stores the fourier transformed model in the column. 
 3. Run gaincal to correct phases:
-    * solint: The time to average the fluctuations over. Start with ~scan length (10-20 minutes), successively decrease (by factor of 2) until about 10-20 seconds. At too low values, the will not be a solution. 
+    * solint: The time to average the fluctuations over. Start with ~scan length (~5 minutes), successively decrease (by factor of 2) until about 10-20 seconds. At too low values, the will not be a solution. 
     * calmode: Always use phase, amplitude calibration can cause considerable artifacts 
     * gaintype: Chose which polarizations to use. Generally for unpolarized data, you can combine them ('T'), otherwise use option ('G')
  
