@@ -32,7 +32,7 @@ Copy the data from the time&frequency-averaged measurement set. It seems like yo
     * gaintype: Chose which polarizations to use. Generally for unpolarized data, you can combine them ('T'), otherwise use option ('G'). 
     * refant: Reference antenna, generally chose an antenna in the center.
  
-Other great resource: 
+Other great resources: 
 * [NRAO presentation](https://science.nrao.edu/facilities/alma/naasc-workshops/nrao-cd-wm16/Selfcal_Madison.pdf) with walkthrough 
 * [Casa guides](https://casaguides.nrao.edu/index.php/Self-Calibration_Template) has template available 
 * [First look at Self Calibration](https://casaguides.nrao.edu/index.php/First_Look_at_Self_Calibration) very similar walkthrough 
