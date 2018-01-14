@@ -35,6 +35,7 @@ Copy the data from the time&frequency-averaged measurement set. It seems like yo
 4. Observe the performance using plotcal. Phase variations should vary smoothly, otherwise it indicates bad data.
 5. If the solution's look smoothly varying, apply the calibration to the data set using [applycal](https://casa.nrao.edu/casadocs-devel/stable/global-task-list/task_applycal/about) which stores the data in the corrected data column.  
 6. To always allow to go back, [split](https://casa.nrao.edu/casadocs-devel/stable/global-task-list/task_split/about) out the corrected data and save as a new measurement set. 
+7. Return to point 2, and add the model again. After a few (~3) self-cals you can start calibrating on the clean image. For that run clean with ~increasing number of cleans. 
 Other great resources: 
 * [NRAO presentation](https://science.nrao.edu/facilities/alma/naasc-workshops/nrao-cd-wm16/Selfcal_Madison.pdf) with walkthrough 
 * [Casa guides](https://casaguides.nrao.edu/index.php/Self-Calibration_Template) has template available 
