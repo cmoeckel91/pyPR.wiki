@@ -31,6 +31,7 @@ Copy the data from the time&frequency-averaged measurement set. It seems like yo
     * calmode: Always use phase, amplitude calibration can cause considerable artifacts 
     * gaintype: Chose which polarizations to use. Generally, for unpolarized data, you can combine them ('T'), otherwise use option ('G'). 
     * refant: Reference antenna, generally chose an antenna in the center.
+    * uvrange: Start with 1/3 to 1/2 of the maximum baseline (`uvrange = '0~15000m'`)
     * combine: Atmospheric delays are frequency dependent, so it is not a good idea to combine them.  
 4. Observe the performance using plotcal. Phase variations should vary smoothly, otherwise it indicates bad data.
 5. If the solution's look smoothly varying, apply the calibration to the data set using [applycal](https://casa.nrao.edu/casadocs-devel/stable/global-task-list/task_applycal/about) which stores the data in the corrected data column.  
