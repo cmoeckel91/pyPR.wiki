@@ -22,7 +22,7 @@
 
 
 ## Self-calibration of the data
-Copy the data from the time&frequency-averaged measurement set. It seems like you cannot overwrite a model, so it is better to copy the original data. 
+Copy the data from the time&frequency-averaged measurement set. Make sure that you have not run uvsub, on your data, as it has modified the raw data. It seems like you cannot overwrite a model, so it is better to copy the original data. 
 
 1. Make model of the planet using, remember the size of the model and the corresponding imsize 
 2. Copy the limb-darkened model in the model column of the measurement set by running [importfits](https://casa.nrao.edu/casadocs-devel/stable/global-task-list/task_importfits/about) and then running [ft](https://casa.nrao.edu/Release3.3.0/docs/UserMan/UserManse31.html) which stores the Fourier transformed model in the column. 
@@ -35,7 +35,7 @@ Copy the data from the time&frequency-averaged measurement set. It seems like yo
     * combine: Atmospheric delays are frequency dependent, so it is not a good idea to combine them.  
 4. Observe the performance using plotcal. Phase variations should vary smoothly, otherwise it indicates bad data.
 5. If the solution's look smoothly varying, apply the calibration to the data set using [applycal](https://casa.nrao.edu/casadocs-devel/stable/global-task-list/task_applycal/about) which stores the data in the corrected data column.  
-6. To always allow to go back, [split](https://casa.nrao.edu/casadocs-devel/stable/global-task-list/task_split/about) out the corrected data and save as a new measurement set. 
+6. To always allow to go back, [mstransform](https://casa.nrao.edu/docs/taskref/mstransform-task.html) out the corrected data and save as a new measurement set. 
 7. Return to point 2, and add the model again. After a few (~3) self-cals you can start calibrating on the clean image. For that run clean with ~increasing number of cleans. 
 
 
