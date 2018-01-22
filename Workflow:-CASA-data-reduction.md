@@ -24,8 +24,8 @@
 ## Self-calibration of the data
 Copy the data from the time&frequency-averaged measurement set. **Make sure that you have not run uvsub, on your data, as it has modified the raw data.** It seems like you cannot overwrite a model, so it is better to copy the original data. 
 
-1. Make model of the planet using, remember the size of the model and the corresponding imsize 
-2. Copy the limb-darkened model in the model column of the measurement set by running [importfits](https://casa.nrao.edu/casadocs-devel/stable/global-task-list/task_importfits/about) and then running [ft](https://casa.nrao.edu/Release3.3.0/docs/UserMan/UserManse31.html) which stores the Fourier transformed model in the column. 
+1. Make model of the planet using, remember the size of the model and the corresponding imsize. 
+2. Make sure you have an empty model column and uncorrecte data. Copy the limb-darkened model in the model column of the measurement set by running [importfits](https://casa.nrao.edu/casadocs-devel/stable/global-task-list/task_importfits/about) and then running [ft](https://casa.nrao.edu/Release3.3.0/docs/UserMan/UserManse31.html) which stores the Fourier transformed model in the column.  
 3. Run gaincal to correct phases:
     * solint: The time to average the fluctuations over. Start with ~scan length (~5 minutes), successively decrease (by a factor of 2) until about 10-20 seconds. At too low values, the will not be a solution. 
     * calmode: Always use phase, amplitude calibration can cause considerable artifacts 
@@ -33,14 +33,14 @@ Copy the data from the time&frequency-averaged measurement set. **Make sure that
     * refant: Reference antenna, generally chose an antenna in the center.
     * uvrange: Start with 1/3 to 1/2 of the maximum baseline (`uvrange = '0~15000m'`)
     * combine: Atmospheric delays are frequency dependent, so it is not a good idea to combine them.  
-4. Observe the performance using plotcal. Phase variations should vary smoothly, otherwise it indicates bad data.
+4. Observe the performance using plotcal. Phase variations should vary smoothly, otherwise, it indicates bad data.
 5. If the solution's look smoothly varying, apply the calibration to the data set using [applycal](https://casa.nrao.edu/casadocs-devel/stable/global-task-list/task_applycal/about) which stores the data in the corrected data column.  
 6. To always allow to go back, [mstransform](https://casa.nrao.edu/docs/taskref/mstransform-task.html) out the corrected data and save as a new measurement set. 
 7. Return to point 2, and add the model again. After a few (~3) self-cals you can start calibrating on the clean image. For that run clean with ~increasing number of cleans. 
 
 
 Observations:
-* if there are too few solutions (even for only a few antennas), restrict the uvrange further. 
+* if there are too few solutions (even for only a few antennas) in plotcal, restrict the uvrange further. 
 
 
 
