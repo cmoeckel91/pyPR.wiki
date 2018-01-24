@@ -26,7 +26,7 @@
 ## Self-calibration of the data
 Copy the data from the time&frequency-averaged measurement set. **Make sure that you have not run uvsub, on your data, as it has modified the raw data.** It seems like you cannot overwrite a model, so it is better to copy the original data. 
 
-1. Make model of the planet using, remember the size of the model and the corresponding imsize. 
+1. Make model of the planet using, remember the size of the model and the corresponding imsize. That is the model should agree in dimension to the eventual tclean components. 
 2. Make sure you have an empty model column and uncorrected data. Copy the limb-darkened model in the model column of the measurement set by running [importfits](https://casa.nrao.edu/casadocs-devel/stable/global-task-list/task_importfits/about) and then running [ft](https://casa.nrao.edu/Release3.3.0/docs/UserMan/UserManse31.html) which stores the Fourier transformed model in the column.  
 3. Run gaincal to correct phases:
     * solint: The time to average the fluctuations over. Start with ~scan length (~5 minutes), successively decrease (by a factor of 2) until about 10-20 seconds. At too low values, the will not be a solution. 
