@@ -8,4 +8,5 @@
     * [[Templates: python function]]
 * Workflows 
     * [[Workflow: Planetary Imaging]]
+    * [[Workflow: Flagging]]
     * [[Workflow: CASA data reduction]]
