@@ -1,7 +1,8 @@
 # Clean, Clean, TClean
 
 ## Check for additional sources in the map 
-1. In CASA run a `tclean` to determine the appropriate beamsize, it will be given in the logger. 
+0. First check if there are any moons in the vicinity using the [ring-node](https://pds-rings.seti.org/tools/). 
+1. In CASA run a `tclean` to determine the appropriate beamsize with only one iteration to make a dirty image, it will simultaneously give in the logger. Look for Bmin, Bmax in the logger's search function. 
 2. Create a limb-darkened model in python with corresponding properties: 
     * Determine the time of the observation, and the beam size 
     * Follow the steps in [[Tutorials: Get started]] to create model including the header 
@@ -19,6 +20,7 @@
      * Multiscale cleaning = [0,3,10,30]
      * User mask set to interactive 
 11. Use CASA's `viewer` to analyze the .image output 
+12. Additional sources, such as Moons and background stars will show up as streaky patterns, somewhat resembling the VLA shape. 
 
 
 ## Self-calibration of the data
