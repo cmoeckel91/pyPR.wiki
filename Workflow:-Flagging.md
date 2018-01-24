@@ -10,8 +10,8 @@ The functionality for plotting the raw data, [plotms](https://casa.nrao.edu/casa
 * Display: Colorize by different data axis and allows you to show flagged points. 
 * if you want to locate a point, click the rectangular box with the green plus, enclose the point you are interested in, and click the button with a magnifying glass on top of a sheet. 
  
-** UV-dist vs Amp ** 
+**UV-dist vs Amp** 
 The first plot is UV dist vs amplitude colorized by antenna or time. For an extended source, it should look like a Bessel function, with noise causing significant deviations from a Bessel function. RFI will show up as spikes on top of the bessel function, additional sources in the view will look like a smaller Bessel functions. 
 
-** Time vs Amp** 
-Colorized by spectral window (spw) allows for identifying possible RFI which is frequency and time dependent.  
+**Time vs Amp** 
+Colorized by spectral window (spw) allows for identifying possible RFI which is frequency and time-dependent.  
