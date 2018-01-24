@@ -2,7 +2,7 @@ Presumably, your data have already been gone through the pipeline, and the first
 
 The functionality for plotting the raw data, [plotms](https://casa.nrao.edu/casadocs/casa-5.1.0/data-examination-and-editing/using-plotms-to-plot-and-edit-visibilities-and-calibration-tables) has a graphical user interface. To shorten the startup of the plotms GUI, make sure to have no entries for vis: `vis = '' `. 
 
-# Plot ms 
+# plotms 
  The GUI has the following options to chose from: 
 * Data: On the left-hand side of the GUI, you can choose the measurement set. For a more concise overview, it is recommended to average over large number of channels (1e5 to average over all of them) and average in time (30s).
 * Axes: chose the corresponding axis. The common culprits are time, frequency, UVdist and Amp. 
@@ -14,4 +14,8 @@ The functionality for plotting the raw data, [plotms](https://casa.nrao.edu/casa
 The first plot is UV dist vs amplitude colorized by antenna or time. For an extended source, it should look like a Bessel function, with noise causing significant deviations from a Bessel function. RFI will show up as spikes on top of the bessel function, additional sources in the view will look like a smaller Bessel functions. 
 
 **Time vs Amp** <br/>
-Colorized by spectral window (spw) allows for identifying possible RFI which is frequency and time-dependent.  
+Colorized by spectral window (spw) allows for identifying possible RFI which is frequency and time-dependent. 
+
+
+# Flagging RFI 
+ 
