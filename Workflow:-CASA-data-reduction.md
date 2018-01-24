@@ -42,7 +42,7 @@ Copy the data from the time&frequency-averaged measurement set. **Make sure that
 
 Self-calibration iteration guidelines: 
 
-| Iteration     | calibration of| calibration on | solint | uvrange | comments |
+| Iteration     | calibration of| calibration on | `solint` | `uvrange` | comments |
 | :------------ |:-------------:|:--------------:|:------:|:-------:|:--------:|
 | 0             | phase         | ld-model       | 350 s  | 0~1/3 $B_max$|     | 
 | 1             | phase         | ld-model       | 250 s  | 0~1/2 $B_max$|       | 
@@ -52,6 +52,9 @@ Self-calibration iteration guidelines:
 | 5             | phase         | cleaned components| 25 s  | no restriction|  check solutions    | 
 | 6             | phase         | cleaned components| 15 s  | no restriction|    |
 | 7             | phase         | cleaned components| 10 s  | no restriction|   |  
+
+
+
 Observations:
 * if there are too few solutions (even for only a few antennas) in plotcal, restrict the uvrange further. 
 
