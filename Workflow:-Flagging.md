@@ -1,0 +1,3 @@
+Presumably, your data have already been gone through the pipeline, and the first round of flagging has been applied. To check the quality of your data, there are a few options available. 
+
+The functionality for plotting the raw data, [plotms](https://casa.nrao.edu/casadocs/casa-5.1.0/data-examination-and-editing/using-plotms-to-plot-and-edit-visibilities-and-calibration-tables) has a graphical user interface. Note that the startup of the GUI automatically plots all the available data, which results in length 
