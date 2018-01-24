@@ -44,9 +44,9 @@ Self-calibration iteration guidelines:
 
 | Iteration     | calibration of| calibration on | `solint` | `uvrange` | comments |
 | :------------ |:-------------:|:--------------:|:------:|:-------:|:--------:|
-| 0             | phase         | ld-model       | 350 s  | 0~1/3 $B_max$|     | 
-| 1             | phase         | ld-model       | 250 s  | 0~1/2 $B_max$|       | 
-| 2             | phase         | cleaned components| 150 s |0~2/3 $B_max$|    | 
+| 0             | phase         | ld-model       | 350 s  | 0~1/3 B_max|     | 
+| 1             | phase         | ld-model       | 250 s  | 0~1/2 B_max|       | 
+| 2             | phase         | cleaned components| 150 s |0~2/3 B_max|    | 
 | 3             | phase         | cleaned components| 75 s  | no restriction|    | 
 | 4             | phase         | cleaned components| 50 s  | no restriction|    | 
 | 5             | phase         | cleaned components| 25 s  | no restriction|  check solutions    | 
