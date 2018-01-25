@@ -18,4 +18,5 @@ Colorized by spectral window (spw) allows for identifying possible RFI which is 
 
 
 # Flagging RFI 
+When flagging data, make sure to give it a version name. This allows you to restore the flags which are backed up under <measurementset.ms>.flagversion
  
