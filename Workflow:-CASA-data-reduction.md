@@ -23,6 +23,11 @@
 12. Additional sources, such as Moons and background stars will show up as streaky patterns, somewhat resembling the VLA shape. 
 
 
+Note you can check the model in plotms: 
+* Plot`UVdist` vs `Amp` 
+* In the axes you can select the data, and there chose the model coloumn 
+ 
+
 ## Self-calibration of the data
 Copy the data from the time&frequency-averaged measurement set. **Make sure that you have not run uvsub, on your data, as it has modified the raw data.** It seems like you cannot overwrite a model, so it is better to copy the original data. 
 
