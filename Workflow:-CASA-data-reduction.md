@@ -26,6 +26,7 @@
 Note you can check the model in plotms: 
 * Plot`UVdist` vs `Amp` 
 * In the axes you can select the data, and there chose the model coloumn 
+* Don't average the data
  
 
 ## Self-calibration of the data
