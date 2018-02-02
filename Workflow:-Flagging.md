@@ -16,6 +16,8 @@ The first plot is UV dist vs amplitude colorized by antenna or time. For an exte
 **Time vs Amp** <br/>
 Colorized by spectral window (spw) allows for identifying possible RFI which is frequency and time-dependent. 
 
+** Amp vs frequency** <br/>
+Colorized by Antenna, this lets you easily identify RFI, as it will only be present in certain frequency channels. Don't average over channels, as you might remove good data points because of a few outliers.  
 
 # Flagging RFI 
 When flagging data, make sure to give it a version name. This allows you to restore the flags which are backed up under <measurementset.ms>.flagversion
