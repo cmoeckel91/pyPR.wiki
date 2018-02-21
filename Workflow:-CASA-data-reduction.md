@@ -42,7 +42,7 @@ Copy the data from the time&frequency-averaged measurement set. **Make sure that
     * refant: Reference antenna, generally chose an antenna in the center.
     * uvrange: Start with 1/3 to 1/2 of the maximum baseline (`uvrange = '0~15000m'`)
     * combine: Atmospheric delays are frequency dependent, so it is not a good idea to combine them.  
-5. Observe the performance using plotcal. Phase variations should vary smoothly, otherwise, it indicates bad data.
+5. Observe the performance using [plotcal](https://casa.nrao.edu/casadocs-devel/stable/global-task-list/task_plotcal/about). Phase variations should vary smoothly, otherwise, it indicates bad data.
 6. If the solution's look smoothly varying, apply the calibration to the data set using [applycal](https://casa.nrao.edu/casadocs-devel/stable/global-task-list/task_applycal/about) which stores the data in the corrected data column.  
 7. To always allow to go back, [mstransform](https://casa.nrao.edu/docs/taskref/mstransform-task.html) out the corrected data and save as a new measurement set. 
 8. Return to point 2, and add the model again. After a few (~3) self-cals you can start calibrating on the clean image. For that run clean with ~increasing number of cleans. 
