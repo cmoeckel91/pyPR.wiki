@@ -34,7 +34,7 @@ Copy the data from the time&frequency-averaged measurement set. **Make sure that
 
 1. Make model of the planet using, remember the size of the model and the corresponding imsize. That is the model should agree in dimension to the eventual tclean components. 
 2. Find the reference antenna and the maximum baseline using [plotants](https://casa.nrao.edu/casadocs/casa-5.0.0/data-examination-and-editing/plotting-antenna-positions). Alternatively, you can use 'UVdist' vs 'amp' plot to find the maximum baseline, and the minimum baseline can reveal the central antennas.   
-3. Make sure you have an empty model column and uncorrected data. Copy the limb-darkened model in the model column of the measurement set by running [importfits](https://casa.nrao.edu/casadocs-devel/stable/global-task-list/task_importfits/about) and then running [ft](https://casa.nrao.edu/Release3.3.0/docs/UserMan/UserManse31.html) which stores the Fourier transformed model in the column.  In later stages of the iteration, you can use the image that comes out of tclean, and ft into the modelcolumn. 
+3. Make sure you have an empty model column and uncorrected data. Copy the limb-darkened model in the model column of the measurement set by running [importfits](https://casa.nrao.edu/casadocs-devel/stable/global-task-list/task_importfits/about) and then running [ft](https://casa.nrao.edu/Release3.3.0/docs/UserMan/UserManse31.html) which stores the Fourier transformed model in the column.  In later stages of the iteration, you can use the image that comes out of tclean, and ft into the model column. 
 4. Run gaincal to correct phases:
     * solint: The time to average the fluctuations over. Start with ~scan length (~5 minutes), successively decrease (by a factor of 2) until about 10-20 seconds. For too small intervals, the SNR is too low to find a solution. 
     * calmode: Always use phase, amplitude calibration can cause considerable artifacts.  
@@ -45,7 +45,7 @@ Copy the data from the time&frequency-averaged measurement set. **Make sure that
 5. Observe the performance using [plotcal](https://casa.nrao.edu/casadocs-devel/stable/global-task-list/task_plotcal/about). Phase variations should vary smoothly, otherwise, it indicates bad data.
 6. If the solution's look smoothly varying, apply the calibration to the data set using [applycal](https://casa.nrao.edu/casadocs-devel/stable/global-task-list/task_applycal/about) which stores the data in the corrected data column.  
 7. To always allow to go back, [mstransform](https://casa.nrao.edu/docs/taskref/mstransform-task.html) out the corrected data and save as a new measurement set. 
-8. Return to point 2, and add the model again. After a few (~3) self-cals you can start calibrating on the clean image. For that run clean with ~increasing number of cleans. 
+8. Return to point 2, and add the model again. After a few (~3) self-cals you can start calibrating on the clean image. For that run clean with ~increasing number of cleans. When starting to clean, use briggs weighting with a robust parameter closer to -0.5 (closer to uniform) and increase it towards 2.0 (natural). 
 
 Self-calibration iteration guidelines: 
 
@@ -53,7 +53,7 @@ Self-calibration iteration guidelines:
 | :------------ |:-------------:|:--------------:|:------:|:-------:|:--------:|
 | 0             | phase         | ld-model       | 350 s  | 0~1/3 B_max|     | 
 | 1             | phase         | ld-model       | 250 s  | 0~1/2 B_max|       | 
-| 2             | phase         | cleaned components| 150 s |0~2/3 B_max|   ft the image into the model coloumn | 
+| 2             | phase         | cleaned components| 150 s |0~2/3 B_max|   ft the image into the model column | 
 | 3             | phase         | cleaned components| 75 s  | no restriction|    | 
 | 4             | phase         | cleaned components| 50 s  | no restriction|    | 
 | 5             | phase         | cleaned components| 25 s  | no restriction|  check solutions    | 
