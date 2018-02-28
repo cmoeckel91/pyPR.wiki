@@ -64,7 +64,9 @@ Self-calibration iteration guidelines:
 
 Observations:
 * if there are too few solutions (even for only a few antennas) in plotcal, restrict the uvrange further. 
-* gaincal does not always get better solution as you go along, keep on checking the residuals
+* gaincal does not always get better solution as you go along, keep on checking the residuals. The easiest way to do that is to use interactive cleaning and check if the RMS off the disk is reducing. 
+* Check that your model is still up to date. Sometimes you might accidentally overwrite your limb-darkened model with tclean 
+* If solutions between antennas vary, only apply it antennas that have siginificant phase solutions (that is that have an appreciatable trend) 
 
 
 
