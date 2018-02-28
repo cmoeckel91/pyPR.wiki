@@ -45,7 +45,7 @@ Copy the data from the time&frequency-averaged measurement set. **Make sure that
 5. Observe the performance using [plotcal](https://casa.nrao.edu/casadocs-devel/stable/global-task-list/task_plotcal/about). Phase variations should vary smoothly, otherwise, it indicates bad data.
 6. If the solution's look smoothly varying, apply the calibration to the data set using [applycal](https://casa.nrao.edu/casadocs-devel/stable/global-task-list/task_applycal/about) which stores the data in the corrected data column.  
 7. To always allow to go back, [mstransform](https://casa.nrao.edu/docs/taskref/mstransform-task.html) out the corrected data and save as a new measurement set. 
-8. Return to point 2, and add the model again. After a few (~3) self-cals you can start calibrating on the clean image. For that run clean with ~increasing number of cleans. When starting to clean, use [briggs](https://casa.nrao.edu/Release4.1.0/doc/UserMan/UserMansu262.html) weighting with a robustness parameter closer to -0.5 (closer to uniform) and increase it towards 2.0 (natural). 
+8. Return to point 2, and add the model again. After a few (~3) self-cals you can start calibrating on the clean image. For that run clean with increasing number of niterations, always use an image for startmodel. When starting to clean, use [briggs](https://casa.nrao.edu/Release4.1.0/doc/UserMan/UserMansu262.html) weighting with a robustness parameter closer to -0.5 (closer to uniform) and increase it towards 2.0 (natural). 
 
 Self-calibration iteration guidelines: 
 
@@ -64,6 +64,7 @@ Self-calibration iteration guidelines:
 
 Observations:
 * if there are too few solutions (even for only a few antennas) in plotcal, restrict the uvrange further. 
+* gaincal does not always get better solution as you go along, keep on checking the residuals
 
 
 
