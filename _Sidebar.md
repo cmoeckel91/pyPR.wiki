@@ -9,6 +9,6 @@
 * CASA tutorial
     * [[Sharing Data Remotely]]
 * Workflows 
-    * [[Workflow: Planetary Imaging]]
+    * [[Workflow: General steps for imaging]]
     * [[Workflow: Flagging]]
     * [[Workflow: CASA data reduction]]
