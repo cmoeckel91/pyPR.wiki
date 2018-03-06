@@ -1,6 +1,4 @@
 ```python   
- # Iteration 1 - Use only specific antenna 
- 
     # Setting the variables 
     vis_previous = 'kband_SC_i1v5.ms'
     vis = 'kband_SC_i2v5.ms'
