@@ -1,25 +1,28 @@
 ```python   
  # Iteration 1 - Use only specific antenna 
-    
-    
+ 
+    # Setting the variables 
     vis_previous = 'kband_SC_i1v5.ms'
     vis = 'kband_SC_i2v5.ms'
     caltable = 'table_i2v5.cal'
+
+    # Splitting out only the corrected data 
     split(vis=vis_previous,outputvis=vis,keepmms=True,field="",spw="",
             scan="",antenna="",correlation="",timerange="",intent="",
             array="",uvrange="",observation="",feed="",datacolumn="corrected",
             keepflags=True,width="1",timebin="0s",combine="")
     
     
-    model = 'kband_SC_i1_S3000v5_dirty.image'
+    # Inserting a model into the model column. 
     #model = 'ldmodel_T132_S3000'
     ft(vis=vis,field="",spw="",model=model,nterms=1,
             reffreq="",complist="",incremental=False,usescratch=False)
     
-    
+    # Running the gain cal 
     solint = '60s'
-    uvrange=''
+    uvrange= '0~15000m'
     refant = 'ea19'
+
     gaincal(vis=vis,caltable=caltable,field="",spw="",intent="",
             selectdata=True,timerange="",uvrange=uvrange,antenna="",scan="",
             observation="",msselect="",solint=solint,combine="",preavg=-1.0,
@@ -29,22 +32,22 @@
             gainfield=[],interp=[],spwmap=[],parang=False)
     
     
-    
+    # Checking if the solutions have a recognizable trend 
     plotcal(caltable=caltable,xaxis="time",yaxis="phase",poln="",field="",
             antenna="",spw="",timerange="",subplot=441,overplot=False,
             clearpanel="Auto",iteration="antenna",plotrange=[],showflags=False,plotsymbol="o",
             plotcolor="blue",markersize=5.0,fontsize=10.0,showgui=True,figfile="")
     
     
-    
+    # If the solutions are good, apply them to the measurement set. 
     applycal(vis="kband_SC_i1v5.ms",field="",spw="",intent="",selectdata=True,
-            timerange="",uvrange="",antenna="01~03,05~12,14~15,17~20,23~25,27",scan="",observation="",
+            timerange="",uvrange="",antenna="",scan="",observation="",
             msselect="",docallib=False,callib="",gaintable=caltable,gainfield=[],
             interp=[],spwmap=[],calwt=[True],parang=False,applymode="",
             flagbackup=True)
     
     
-    # Tclean 
+    # Run Tclean to obtain an image  
     imagename = 'kband_SC_i1_S3000v5_dirty' #Imagename 
     niter = 1 # Number of iterations 
     imsize = [3000]
