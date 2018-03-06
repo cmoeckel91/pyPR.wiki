@@ -54,9 +54,14 @@ Self-calibration iteration guidelines:
 | 0             | phase         | ld-model       | 350 s  | 0~1/3 B_max|     | 
 | 1             | phase         | ld-model       | 250 s  | 0~1/2 B_max|       | 
 | 2             | phase         | cleaned components| 150 s |0~2/3 B_max|   ft the image into the model column | 
+
+Often this is enough, only continue you when you get good solutions for your antennas. If your solutions do not show you considerable trend anymore, you start introducing noise in your data and your image quality deteriorates. 
+
+| Iteration     | calibration of| calibration on | `solint` | `uvrange` | comments |
+| :------------ |:-------------:|:--------------:|:------:|:-------:|:--------:|
 | 3             | phase         | cleaned components| 75 s  | no restriction|    | 
 | 4             | phase         | cleaned components| 50 s  | no restriction|    | 
-| 5             | phase         | cleaned components| 25 s  | no restriction|  check solutions    | 
+| 5             | phase         | cleaned components| 25 s  | no restriction|    | 
 | 6             | phase         | cleaned components| 15 s  | no restriction|    |
 | 7             | phase         | cleaned components| 10 s  | no restriction|   |  
 
@@ -65,8 +70,9 @@ Self-calibration iteration guidelines:
 Observations:
 * if there are too few solutions (even for only a few antennas) in plotcal, restrict the uvrange further. 
 * gaincal does not always get better solution as you go along, keep on checking the residuals. The easiest way to do that is to use interactive cleaning and check if the RMS off the disk is reducing. 
-* Check that your model is still up to date. Sometimes you might accidentally overwrite your limb-darkened model with tclean 
-* If solutions between antennas vary, only apply it antennas that have siginificant phase solutions (that is that have an appreciatable trend) 
+* Check that your model is still up to date. Sometimes you might accidentally overwrite your limb-darkened model with tclean. 
+
+
 
 
 
