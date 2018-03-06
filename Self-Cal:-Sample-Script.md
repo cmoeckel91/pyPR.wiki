@@ -1,4 +1,5 @@
-    # Iteration 1 - Use only specific antenna 
+```python   
+ # Iteration 1 - Use only specific antenna 
     
     
     vis_previous = 'kband_SC_i1v5.ms'
@@ -66,7 +67,7 @@
             maskresolution="",nmask=0,sidelobethreshold=3.0,noisethreshold=5.0,lownoisethreshold=1.5,
             negativethreshold=0.0,smoothfactor=1.0,minbeamfrac=0.3,cutthreshold=0.01,growiterations=75,
             restart=True,savemodel="none",calcres=True,calcpsf=True,parallel=False)
-
+```
 
 
 
