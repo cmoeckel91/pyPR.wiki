@@ -12,5 +12,6 @@
     * [[Workflow: General steps for imaging]]
     * [[Workflow: Flagging]]
     * [[Workflow: CASA data reduction]]
+    * [[Workflow: Miriad Deprojection]]
 * Sample scripts 
     * [[Self-Cal: Sample Script]]
