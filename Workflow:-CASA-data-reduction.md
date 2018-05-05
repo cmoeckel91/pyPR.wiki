@@ -11,7 +11,7 @@
 4. Make a copy of the measurement set with an empty model column (model column cannot be overwritten) 
 5. Transfer the model in the Fourier space and store it in the measurement set using CASA's `ft` 
 6. Subtract the model from the data using CASA `uvsub` 
-7. Run a test in CASA -`tclean` with `niter = 1` to test the agreement between model and data 
+7. Run a test in CASA -`tclean` with `niter = 1` to test the agreement between model and data. Set normtype=’flatsky’ to avoid primary beam effects. 
 8. Return to python and use the `<Planet>.<Model>.shift(data,dx,dy)` functionality to shift the model accordingly by dx and dy pixel. 
 9. Repeat steps 2-6 
 10. Run tclean: 
