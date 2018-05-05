@@ -41,6 +41,10 @@ alternatively for a custome image size in units brightness temperature.  <br/>
 # Plot the model 
 `Jupiter.Model.plot(Jupiter.Model.data)`<br/>
 
+# Adjust the center of the model 
+Thiss will shift the center by 10 pixels in the right ascension, and by 10 pixels in the declination. 
+`Jupiter.Model.shift_center(10,10)` 
+
 # Export the model 
 Export the model data to a FITS file, including the header. The functionality for exporting the model in brightness temperature is still in development. 
 `Jupiter.Model.exportasfits(Jupiter.Model.data, exportname = 'output',units = 'Jy/pixel')`<br/>
