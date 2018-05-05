@@ -19,6 +19,7 @@
      * set the cell size according to pyPR prediction (beam size/psfsampling) 
      * Multiscale cleaning = [0,3,10,30]
      * User mask set to interactive 
+     * Set `normtype=’flatsky’` to avoid primary beam effects  
 11. Use CASA's `viewer` to analyze the .image output 
 12. Additional sources, such as Moons and background stars will show up as streaky patterns, somewhat resembling the VLA shape. 
 
