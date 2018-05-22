@@ -7,7 +7,7 @@ Navigate to the list by tasks, and locate hifv_plotsummary. These are the things
 * Calibrated Amplitude vs frequency on your calibrator. Compare the values to the [VLA calibrator manual](Calibrator manual: http://www.vla.nrao.edu/astro/calib/manual/) and make sure the fluxes are within a factor of about two. There shouldn't be any outliers, with a smoothly varying flux profile. 
 * The phase will be calibrated using self-cal so you can be more lenient. Nevertheless, large outliers on the scale of several tenth of degree must be flagged as well. 
 
-The flagging should not be done interactively much rather you should provide the information for the pipeline using the [https://science.nrao.edu/facilities/vla/data-processing/pipeline#section-17](Pipeline flagging template)  
+The flagging should not be done interactively much rather you should provide the information for the pipeline using the [Pipeline flagging template](https://science.nrao.edu/facilities/vla/data-processing/pipeline#section-17)
 
 
 
