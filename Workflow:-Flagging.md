@@ -1,6 +1,6 @@
 Presumably, your data have already been gone through the pipeline, and the first round of flagging has been applied. To check the quality of your data, there are a few options available. 
 
-Check the pipeline output using the supplied html files using Firefox (Chrome and Safari have known problems). You'll find all the relevant information in the following path: 
+Check the pipeline output using the supplied html files using Firefox (Chrome and Safari have known problems). You'll find all the relevant information in the following path: <br/>
 `<Path to measurement set>/pipeline-<date_of_observation>/html` <br/>
 Navigate to the list by tasks, and locate hifv_plotsummary. These are the things you want to be looking for: 
 
