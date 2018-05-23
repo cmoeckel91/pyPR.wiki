@@ -33,4 +33,39 @@ All you need for your Pipeline to run is the ASDM file, as provided by the Archi
     finally:
         h_save()
 ***
+ 
+## Running the pipeline 
+There are two options to run the pipeline. It's probably a good idea to run the pipeline on the NRAO clusters, since you need an excessive amount of computing. 
 
+### Option 1: batch mode (recommended) 
+This option runs without scheduling a node, and is not killed if you accidentally exceed your node's capabilities. Option 2 never worked for me, so I resorted to Option 1 instead. 
+1. ssh to the [https://science.lbo.us/facilities/vla/docs/manuals/computing-resources/accounts](NRAO-cluster) 
+2. Navigate to your folder where your ASDM and your pipescript is stored 
+3. Create a bash file (batch_pipescript.sh). Change the working directory to where your data are stored, and change the direction where your casa_pipescript.py is found. 
+
+*** 
+    #PBS -V                                                 # Export all environment variables from the qsub commands environment to the batch job.
+    #PBS -l pmem=36gb,pvmem=46gb                            # Amount of memory needed by each processor (ppn) in the job.
+    #PBS -d /lustre/aoc/observers/nm-10117/data/pipeline # Working directory (PBS_O_WORKDIR) set to your Lustre area
+    #PBS -m afe     # Send email when Jobs abort, fail or executed well 
+    
+    xvfb-run -d casa-pipe --nogui -c /lustre/aoc/observers/nm-10117/data/pipeline/casa_pipescript.py
+***
+
+
+### Option 2: interactive cluster 
+1. ssh to the [https://science.lbo.us/facilities/vla/docs/manuals/computing-resources/accounts](NRAO-cluster) 
+2. Request a node (should only take a few moments)
+   	ssh nmpost-master
+	# 14 days, one core 
+	nodescheduler --request 14 1 
+	# find your nmpost, mine was nmpost014  
+	qstat -n1u nm-10117
+3. ssh into your computing node 
+	# ssh to post 
+	ssh nmpost014
+4. Navigate to your folder where your ASDM and your pipescript is stored 
+5. Start casa in pipemode and run the pipescript 
+     casa-pipe 
+     #In CASA
+     execfile('casa_pipescript.py')
