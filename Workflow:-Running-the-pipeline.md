@@ -65,14 +65,14 @@ ssh nmpost-master
 ***
 3. ssh into your computing node 
 ***
-# ssh to post 
+       # ssh to post 
 	ssh nmpost014
 ***
 4. Navigate to your folder where your ASDM and your pipescript is stored 
 5. Start casa in pipemode and run the pipescript 
 
 ***
-casa-pipe 
+     casa-pipe 
      #In CASA
      execfile('casa_pipescript.py')
 ***
