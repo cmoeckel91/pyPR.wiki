@@ -58,7 +58,7 @@ This option runs without scheduling a node, and is not killed if you accidentall
 2. Request a node (should only take a few moments)
 
         `ssh nmpost-master
-	# 14 days, one core 
+	\# 14 days, one core 
 	nodescheduler --request 14 1 
 	# find your nmpost, mine was nmpost014  
 	qstat -n1u nm-10117`
