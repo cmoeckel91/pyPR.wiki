@@ -56,12 +56,13 @@ This option runs without scheduling a node, and is not killed if you accidentall
 ### Option 2: interactive cluster 
 1. ssh to the [NRAO-cluster](https://science.lbo.us/facilities/vla/docs/manuals/computing-resources/accounts) (Submit a ticket if you don't have an account) 
 2. Request a node (should only take a few moments)
-
-        `ssh nmpost-master
+*** 
+        ssh nmpost-master
 	\# 14 days, one core 
 	nodescheduler --request 14 1 
-	# find your nmpost, mine was nmpost014  
-	qstat -n1u nm-10117`
+	\# find your nmpost, mine was nmpost014  
+	qstat -n1u nm-10117
+***
 3. ssh into your computing node 
 `
         # ssh to post 
