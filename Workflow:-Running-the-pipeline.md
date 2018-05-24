@@ -39,7 +39,7 @@ There are two options to run the pipeline. It's probably a good idea to run the 
 
 ### Option 1: batch mode (recommended) 
 This option runs without scheduling a node, and is not killed if you accidentally exceed your node's capabilities. Option 2 never worked for me, so I resorted to Option 1 instead. 
-1. ssh to the [NRAO-cluster](https://science.lbo.us/facilities/vla/docs/manuals/computing-resources/accounts) 
+1. ssh to the [NRAO-cluster](https://science.lbo.us/facilities/vla/docs/manuals/computing-resources/accounts) and then into the `nmpost-master`
 2. Navigate to your folder where your ASDM and your pipescript is stored 
 3. Create a bash file (batch_pipescript.sh). Change the working directory to where your data are stored, and change the direction where your casa_pipescript.py is found. 
 
