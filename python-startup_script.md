@@ -45,8 +45,8 @@ The startup script can be found in your home directory, inside your [Profile](ht
     del paste_copies
 
 For the line profiler, you need to install it first. <br/>
-'conda install line_profiler'
+`conda install line_profiler`
 
 Here is how to use it: <br/>
-'%lprun -f function function(inputs)'
+`%lprun -f function function(inputs)`
 
