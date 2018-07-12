@@ -4,7 +4,8 @@
     * [[Tutorials: Git setup]]
     * [[Tutorials: Git workflow]] 
 * python tutorials 
-    * [[python: Change version]] 
+    * [[python: change version]] 
+    * [[IPython: startup script]]
     * [[Templates: python function]]
 * CASA tutorial
     * [[Sharing Data Remotely]]
