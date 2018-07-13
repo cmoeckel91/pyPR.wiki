@@ -1,5 +1,16 @@
 Sometimes it can be helpful to switch between python versions 2<->3. Follow these points to switch between them. 
 
+## Combined 
+1. Install and create a new environment directly:
+`conda create --name <name> python=x.x`<br/>
+`conda create --name py36 python=3.6`
+
+2. Check if ipython calls the right version of python. If not follow these steps, and go to your environment: 
+1. ` $HOME/anaconda/envs/<name>/bin`<br/> 
+2. vi ipython 
+3. change the version of python to use in the first line (#!<pwd>python -> #!<pwd>python3.6)
+
+## Step by step 
 1. Install an alternative python environment <br/>
 `conda install python=2.7.8` <br/> 
 or<br/>
