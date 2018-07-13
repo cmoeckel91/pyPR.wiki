@@ -9,7 +9,7 @@ Sometimes it can be helpful to switch between python versions 2<->3. Follow thes
 If not follow these steps, and go to your environment: 
 1. `cd $HOME/anaconda/envs/<name>/bin`<br/> 
 2. vi ipython 
-3. change the version of python to use in the first line (`#!<pwd>/python -> #!<pwd>/python3.6`)
+3. change the version of python to use in the first line (`#!<pwd>/python -> #!<pwd>/pythonx.x`)
 
 ## Step by step 
 1. Install an alternative python environment <br/>
