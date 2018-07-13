@@ -7,7 +7,7 @@ Sometimes it can be helpful to switch between python versions 2<->3. Follow thes
 
 ## Make sure IPython calls the right python version  
 If not follow these steps, and go to your environment: 
-1. ` $HOME/anaconda/envs/<name>/bin`<br/> 
+1. `cd $HOME/anaconda/envs/<name>/bin`<br/> 
 2. vi ipython 
 3. change the version of python to use in the first line (#!<pwd>python -> #!<pwd>python3.6)
 
