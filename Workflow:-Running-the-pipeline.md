@@ -72,7 +72,7 @@ This option runs without scheduling a node, and is not killed if you accidentall
 5. Start casa in pipemode and run the pipescript 
 
 ***
-    casa-pipe 
+    casa --pipeline 
     #In CASA
     execfile('casa_pipescript.py')
 ***
