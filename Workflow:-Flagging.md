@@ -10,11 +10,12 @@ Navigate to the list by tasks, and locate hifv_plotsummary. These are the things
 The flagging should not be done interactively much rather you should provide the information for the pipeline using the [Pipeline flagging template](https://science.nrao.edu/facilities/vla/data-processing/pipeline#section-17)
 
 ## Identifying flags in plotms
-I developed software that facilitates the flagging process by producing statistics on the flagged baselines. 
+I developed software that facilitates the flagging process by producing statistics on the flagged baselines. The first step requires finding noisy data and finding their commonalities; often there are only a few baselines that affect the data.   
 
-1. Identify noisy data through [plotms](https://casa.nrao.edu/docs/TaskRef/plotms-task.html). I prefer calling plotms directly from the command line, instead of manually entering the information in the GUI, since the GUI is very unresponsive for large datasets. 
-2. Do NOT set an iteraxis to spw, since it slows down the whole procedure substantially. 
-3. Do NOT over-average, since this will hide your noisy baselines in the data 
+1. For best results, start a new CASA session, since we will be using the casalogger for our purposes.  
+2. Identify noisy data through [plotms](https://casa.nrao.edu/docs/TaskRef/plotms-task.html). I prefer calling plotms directly from the command line, instead of manually entering the information in the GUI, since the GUI is very unresponsive for large datasets. 
+3. Do **NOT** set an iteraxis to spw, since it slows down the whole procedure substantially. Instead select one spw and go through them manually. 
+4. Do **NOT** over-average, since this will hide your noisy baselines in the data 
 
 
 ```python 
@@ -38,3 +39,19 @@ plotms(vis=vis, selectdata = selectdata, spw=spw, yaxis=yaxis, xaxis=xaxis,
 iteraxis=iteraxis, coloraxis=coloraxis, ydatacolumn=ydatacolumn, field=field, 
 plotrange=plotrange, averagedata=averagedata, avgchannel=avgchannel,avgtime=avgtime)
 '''
+
+## Locating noisy data 
+1. Once the Bessel function shows up (Plotting takes time), noisy data will appear above the typical Bessel function. Remember that your planetary signal is strong, so you won't flag actual data if it exceeds your amplitudes by more than a few percents. 
+2. `coloraxis      	= 'antenna1' ` assures that individual baselines are color-coded, and there should be few but prominent spikes in certain colors. 
+3. In the plotms there is a functionality to draw boxes (a rectenangle with a green plus in the bottom right corner). Draw small boxes in the regions where you find the noise. Do **NOT** draw large boxes as there is a limit of 1000 points that can be located, and this will require a few rounds of extra flagging otherwise. Instead identify a spike, and draw a box that captures about 50 points. 
+4. Once boxes have captured the majority of the noisy baselines, click the locate button (White sheet of paper with a magnifying glass). The logger will now find the corresponding information for the flagged baselines. 
+5. The last line of the logger will indicate how many baselines were identified. Hopefully, the number is below 1000. 
+
+## Walking through the spw space 
+1. Manually change the spw on the left hand side on the GUI of plotms. This way the boxes that were drawn initially are conserved, and redrawing them won't take an eternity. 
+2. Continue until all spw have been inspected. At times the interface appears frozen, but will continue to respond with the patience of a Buddhist. 
+3. Close the casa session and find the casa-logger file in the folder that casa was executed in. `ls -lt` sorts the directory by date, and the casa-logger file should be file that was modified last.  
+
+## Producing the flag statistics 
+1. Copy the logger file to a different working directory, where you run your pyPR code. 
+2. Use flagstatiscs in CASAtools to do the dirty work for you. 
