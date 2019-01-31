@@ -38,7 +38,7 @@ avgtime        = '60'
 plotms(vis=vis, selectdata = selectdata, spw=spw, yaxis=yaxis, xaxis=xaxis, 
 iteraxis=iteraxis, coloraxis=coloraxis, ydatacolumn=ydatacolumn, field=field, 
 plotrange=plotrange, averagedata=averagedata, avgchannel=avgchannel,avgtime=avgtime)
-'''
+```
 
 ## Locating noisy data 
 1. Once the Bessel function shows up (Plotting takes time), noisy data will appear above the typical Bessel function. Remember that your planetary signal is strong, so you won't flag actual data if it exceeds your amplitudes by more than a few percents. 
@@ -53,5 +53,15 @@ plotrange=plotrange, averagedata=averagedata, avgchannel=avgchannel,avgtime=avgt
 3. Close the casa session and find the casa-logger file in the folder that casa was executed in. `ls -lt` sorts the directory by date, and the casa-logger file should be file that was modified last.  
 
 ## Producing the flag statistics 
-1. Copy the logger file to a different working directory, where you run your pyPR code. 
-2. Use flagstatiscs in CASAtools to do the dirty work for you. 
+1. Copy the logger file to a different working directory, where you run your pyPR code. Start up IPython/python in the folder where the pyPR folder sits. 
+2. Use flagstatiscs in CASAtools, and provide the path and the name of the log file to do the dirty work for you. 
+
+```
+
+import CASAtools as ct 
+logger = [pathlog+'casa-20190116-230013.log',]
+flags  = ct.locate2template(logger, 'automatedflags.txt') 
+ct.flagstatistics(flags) 
+```
+
+3. The code will run and return a histogram for each spw 
