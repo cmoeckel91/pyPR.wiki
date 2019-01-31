@@ -17,12 +17,13 @@ I developed software that facilitates the flagging process by producing statisti
 
 
 ```python 
+vis             = 'MS/Jup_201701_x_band.ms' 
 xaxis		= 'UVwave' 
 yaxis 		= 'Amp' 
 selectdata 	= True
 spw		= '1'
 
-vis             = 'MS/Jup_201701_x_band.ms' 
+
 iteraxis       	= '' 
 coloraxis      	= 'antenna1' 
 ydatacolumn    	= 'data'  
