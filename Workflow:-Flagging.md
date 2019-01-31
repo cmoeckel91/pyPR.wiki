@@ -57,7 +57,6 @@ plotrange=plotrange, averagedata=averagedata, avgchannel=avgchannel,avgtime=avgt
 2. Use flagstatiscs in CASAtools, and provide the path and the name of the log file to do the dirty work for you. `minfreq=x` is the keyword used to ignore baselines with less than x baselines flagged. `targetfieldID=0` use this in order to make sure you are not flagging also the calibrators. Can be found in the listobs.
 
 ```
-
 import CASAtools as ct 
 logger = [pathlog+'casa-20190116-230013.log',]
 flags  = ct.locate2template(logger, 'automatedflags.txt') 
@@ -69,7 +68,9 @@ ct.flagstatistics(flags,minfreq=10,targetfieldID=0)
 4. At the same time, it will output text to the terminal that can be copy-pasted into a text file, which automatically flags the affected baselines above the chosen minfreq. I generally first set minfreq to 0 and then find a good cut off based on the histogram, and rerun the code with a better minfreq. 
 
 ## Apply flags in Casa 
-1. First create a flagversion snapshot:e.g.  `flagmanager(vis = vis, versionname='Manual_pyPR_flags',comment='Based on pyPR.CASAtools.flagstatistics, iteration 1',mode='save')` 
+1. First create a flagversion snapshot: e.g.
+    `flagmanager(vis = vis, versionname='Manual_pyPR_flags',comment='Based on pyPR.CASAtools.flagstatistics, iteration 1',mode='save')` 
 2. Run a test run to see how much is flagged by using the action = 'calculate' option. It will go through the measurement set and give a percentage of flagged data at the end: 
-`flagdata(vis = vis, mode='list', inpfile='Flags/flags_i4.txt',action='calculate' )`
-3. If happy with the results, apply the flags: `flagdata(vis = vis, mode='list', inpfile='Flags/flags_i4.txt',action='apply' )`
+    `flagdata(vis = vis, mode='list', inpfile='Flags/flags_i4.txt',action='calculate' )`
+3. If happy with the results, apply the flags: 
+    `flagdata(vis = vis, mode='list', inpfile='Flags/flags_i4.txt',action='apply' )`
