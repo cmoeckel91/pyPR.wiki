@@ -68,9 +68,9 @@ ct.flagstatistics(flags,minfreq=10,targetfieldID=0)
 4. At the same time, it will output text to the terminal that can be copy-pasted into a text file, which automatically flags the affected baselines above the chosen minfreq. I generally first set minfreq to 0 and then find a good cut off based on the histogram, and rerun the code with a better minfreq. 
 
 ## Apply flags in Casa 
-1. First create a flagversion snapshot: e.g.
+1. First create a flagversion snapshot: e.g.<br/>
     `flagmanager(vis = vis, versionname='Manual_pyPR_flags',comment='Based on pyPR.CASAtools.flagstatistics, iteration 1',mode='save')` 
-2. Run a test run to see how much is flagged by using the action = 'calculate' option. It will go through the measurement set and give a percentage of flagged data at the end: 
+2. Run a test run to see how much is flagged by using the action = 'calculate' option. It will go through the measurement set and give a percentage of flagged data at the end: <br/>
     `flagdata(vis = vis, mode='list', inpfile='Flags/flags_i4.txt',action='calculate' )`
-3. If happy with the results, apply the flags: 
+3. If happy with the results, apply the flags: <br/>
     `flagdata(vis = vis, mode='list', inpfile='Flags/flags_i4.txt',action='apply' )`
