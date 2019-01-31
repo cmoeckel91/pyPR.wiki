@@ -20,7 +20,7 @@ I developed software that facilitates the flagging process by producing statisti
 xaxis		= 'UVwave' 
 yaxis 		= 'Amp' 
 selectdata 	= True
-spw		='1
+spw		= '1'
 
 vis             = 'MS/Jup_201701_x_band.ms' 
 iteraxis       	= '' 
@@ -33,5 +33,7 @@ averagedata     = True
 avgchannel     = ''        #  Average over channel (blank = False, otherwise value in channels)
 avgtime        = '60'        #  Average over time (blank = False, otherwise value in seconds)
 
-plotms(vis=vis, selectdata = selectdata, spw=spw, yaxis=yaxis, xaxis=xaxis, iteraxis=iteraxis, coloraxis=coloraxis, ydatacolumn=ydatacolumn, field=field, plotrange=plotrange, averagedata=averagedata, avgchannel=avgchannel,avgtime=avgtime)
+plotms(vis=vis, selectdata = selectdata, spw=spw, yaxis=yaxis, xaxis=xaxis, iteraxis=iteraxis,
+coloraxis=coloraxis, ydatacolumn=ydatacolumn, field=field, plotrange=plotrange, 
+averagedata=averagedata, avgchannel=avgchannel,avgtime=avgtime)
 '''
