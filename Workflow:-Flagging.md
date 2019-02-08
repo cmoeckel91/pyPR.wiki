@@ -19,7 +19,7 @@ I developed software that facilitates the flagging process by producing statisti
 
 
 ```python 
-vis             = 'MS/Jup_201701_x_band.ms' 
+vis             = '../MS/' 
 xaxis		= 'UVwave' 
 yaxis 		= 'Amp' 
 selectdata 	= True
@@ -29,7 +29,7 @@ spw		= '1'
 iteraxis       	= '' 
 coloraxis      	= 'antenna1' 
 ydatacolumn    	= 'data'  
-field 		= '1'
+field 		= ''
 plotrange 	= [0,0,0,0]
 averagedata     = True 
 
